@@ -23,7 +23,7 @@ except requests.exceptions.RequestException as e:
 all_data_flat = [item for sublist in all_data for item in sublist]
 df = pd.DataFrame(all_data_flat)
 
-# Lag ulike dataframes basert på hva som skal filtreres
+# Lag ulike dataframes basert på hva som skal filtreres #todo: flytt filtreringen etter at jeg henter koorinater og utvid koordinatkoden til å også hente ut andre ting som f.eks privatskolelovgodkjenning
 privatskoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == True)]
 offentlige_skoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == False) & (df["ErAktiv"] == True)]
 nedlagte_privatskoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == False)]
