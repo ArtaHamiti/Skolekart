@@ -32,7 +32,7 @@ nedlagte_offentlige_skoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["
 private_grunnskoler = df[(df["ErGrunnskole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == True)]
 offentlige_grunnskoler = df[(df["ErGrunnskole"] == True) & (df["ErPrivatskole"] == False) & (df["ErAktiv"] == True)]
 
-# Hent ut koordinatene til skolene via organisasjonsnummer - gør denne om til generell funksjon som henter utfra df-ene over og gjør om til csv
+# Hent ut koordinatene til skolene via organisasjonsnummer - gjør denne om til generell funksjon som henter utfra df-ene over og gjør om til csv
 
 def get_coordinates(base_url_info_schools: str, filtered_df: pd.DataFrame, new_file_name: str) -> pd.DataFrame:
     res = pd.DataFrame(columns=["Navn", "Breddegrad", "Lengdegrad", "Organisasjonsnummer"])
@@ -44,8 +44,12 @@ def get_coordinates(base_url_info_schools: str, filtered_df: pd.DataFrame, new_f
             response_school.raise_for_status()  # Raise an error for bad status codes
             data = response_school.json()
             koordinater = data.get("Koordinat")
-            lengdegrad = koordinater.get("Lengdegrad")
-            breddegrad = koordinater.get("Breddegrad")
+            if koordinater is not None:
+                lengdegrad = koordinater.get("Lengdegrad")
+                breddegrad = koordinater.get("Breddegrad")
+            else:
+                lengdegrad = 0
+                breddegrad = 0
             res = pd.concat([res, pd.DataFrame({"Navn": [data.get("Navn")], "Breddegrad": [breddegrad], "Lengdegrad": [lengdegrad], "Organisasjonsnummer": [school_id]})], ignore_index=True)
             count += 1
             print(f"La til skole nummer {count} av {len(filtered_df)}")
@@ -56,7 +60,7 @@ def get_coordinates(base_url_info_schools: str, filtered_df: pd.DataFrame, new_f
     return res
 
 
-get_coordinates(base_url_info_schools, privatskoler_vgs, "privatskoler_vgs.csv")         
-get_coordinates(base_url_info_schools, private_grunnskoler, "private_grunnskoler.csv")     
-#get_coordinates(base_url_info_schools, offentlige_skoler_vgs, "offentlige_vgs.csv")
+#get_coordinates(base_url_info_schools, privatskoler_vgs, "privatskoler_vgs.csv")         
+#get_coordinates(base_url_info_schools, private_grunnskoler, "private_grunnskoler.csv")     
+get_coordinates(base_url_info_schools, offentlige_skoler_vgs, "offentlige_vgs.csv")
 #get_coordinates(base_url_info_schools, offentlige_grunnskoler, "offentlige_grunnskoler.csv")
