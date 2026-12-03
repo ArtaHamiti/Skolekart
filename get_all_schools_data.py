@@ -1,6 +1,5 @@
 import requests
 import pandas as pd
-import json
 
 # API-url'er
 base_url_all_schools = "https://data-nsr.udir.no/v4/enheter"
@@ -20,9 +19,9 @@ try:
             all_org_numbers.append(dictionary["Organisasjonsnummer"])
 except requests.exceptions.RequestException as e:
     print(f"An error occurred: {e}")
-df = pd.DataFrame([item for item in all_org_numbers])
+all_org_numbers_df = pd.DataFrame([item for item in all_org_numbers])
 
-
+# Hjelpefunksjon som henter ut verdien til en gitt nøkkel fra et JSON-objekt, uavhengig av hvor dypt den ligger i strukturen
 _NOT_FOUND = object()
 def get_json_value_using_key(json_object, key: str):
     if isinstance(json_object, dict):
@@ -40,8 +39,8 @@ def get_json_value_using_key(json_object, key: str):
                 return result
     return _NOT_FOUND
 
-
-def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame, new_file_name: str) -> pd.DataFrame:
+# Funksjon som henter ut ønsket informasjon for hver skole basert på organisasjonsnummeret
+def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame) -> pd.DataFrame:
     chosen_columns = ["Navn", "Organisasjonsnummer", "Breddegrad", "Lengdegrad", "Fylkesnummer", "ErAktiv", "UtgaattDato", "ErSkole", "ErPrivatskole", "ErVideregaaendeSkole", "ErGrunnskole", "ErOffentligSkole", "ErSpesialskole", "Godkjenningslov", "Elevtall", "AntallAnsatte", "OppstartsEllerStiftelsesdato"]
     res = pd.DataFrame(columns=chosen_columns)
     count = 0
@@ -64,27 +63,12 @@ def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame, new_file_na
         except requests.exceptions.RequestException as e:
             print(f"An error occurred while fetching school info: {e}")
     res = res.sort_values(by="Navn")
-    #res.to_csv(new_file_name, index=False)
     return res
 
-test_df = pd.DataFrame({0: [986779795, 974595001]})
+all_schools_df = get_chosen_info(base_url_info_per_school, all_org_numbers_df)
+all_schools_df.to_csv("all_schools.csv", index=False, header=False)
 
-print(get_chosen_info(base_url_info_per_school, test_df, "tester"))
-
-#get_coordinates(base_url_info_per_school, privatskoler_vgs, "privatskoler_vgs.csv")         
-#get_coordinates(base_url_info_per_school, private_grunnskoler, "private_grunnskoler.csv")     
-#get_coordinates(base_url_info_per_school, offentlige_skoler_vgs, "offentlige_vgs.csv")
-#get_coordinates(base_url_info_per_school, offentlige_grunnskoler, "offentlige_grunnskoler.csv")
+# todo: nå gjør koden at jeg må hente alle 18k skoler flrst og så filtrere. Det tar lang tid å hente alle skolene med get chosen info., kanskje grov-filtrere i første request, f.eks. med parametere som "ErAktiv" og "ErSkole" for å hente færre skoler. Da kan jeg filtrere ned til de skolene jeg faktisk vil ha info om, og så hente info om dem.?
 
 
-'''
 
-# Lag ulike dataframes basert på hva som skal filtreres #todo: flytt filtreringen etter at jeg henter koorinater og utvid koordinatkoden til å også hente ut andre ting som f.eks privatskolelovgodkjenning
-privatskoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == True)]
-offentlige_skoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == False) & (df["ErAktiv"] == True)]
-nedlagte_privatskoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == False)]
-nedlagte_offentlige_skoler_vgs = df[(df["ErVideregaaendeSkole"] == True) & (df["ErPrivatskole"] == False) & (df["ErAktiv"] == False)]
-# Nedlagte offentlige skoler og nye privatskoler i samme kart - ikke brukt disse ennå
-private_grunnskoler = df[(df["ErGrunnskole"] == True) & (df["ErPrivatskole"] == True) & (df["ErAktiv"] == True)]
-offentlige_grunnskoler = df[(df["ErGrunnskole"] == True) & (df["ErPrivatskole"] == False) & (df["ErAktiv"] == True)]
-'''
