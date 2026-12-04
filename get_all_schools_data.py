@@ -16,10 +16,12 @@ try:
         response_page.raise_for_status()
         data = response_page.json()
         for dictionary in data["EnhetListe"]:
-            all_org_numbers.append(dictionary["Organisasjonsnummer"])
+            if dictionary["ErSkole"] == True: # Kun hent organisasjonsnummer for skoler
+                all_org_numbers.append(dictionary["Organisasjonsnummer"])
 except requests.exceptions.RequestException as e:
     print(f"An error occurred: {e}")
 all_org_numbers_df = pd.DataFrame([item for item in all_org_numbers])
+
 
 # Hjelpefunksjon som henter ut verdien til en gitt nøkkel fra et JSON-objekt, uavhengig av hvor dypt den ligger i strukturen
 _NOT_FOUND = object()
@@ -41,7 +43,7 @@ def get_json_value_using_key(json_object, key: str):
 
 # Funksjon som henter ut ønsket informasjon for hver skole basert på organisasjonsnummeret
 def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame) -> pd.DataFrame:
-    chosen_columns = ["Navn", "Organisasjonsnummer", "Breddegrad", "Lengdegrad", "Fylkesnummer", "ErAktiv", "UtgaattDato", "ErSkole", "ErPrivatskole", "ErVideregaaendeSkole", "ErGrunnskole", "ErOffentligSkole", "ErSpesialskole", "Godkjenningslov", "Elevtall", "AntallAnsatte", "OppstartsEllerStiftelsesdato"]
+    chosen_columns = ["Navn", "Organisasjonsnummer", "Breddegrad", "Lengdegrad", "Fylkesnummer", "ErAktiv", "UtgaattDato", "ErPrivatskole", "ErVideregaaendeSkole", "ErGrunnskole", "ErOffentligSkole", "ErSpesialskole", "Godkjenningslov", "Elevtall", "AntallAnsatte", "OppstartsEllerStiftelsesdato"]
     res = pd.DataFrame(columns=chosen_columns)
     count = 0
     length = len(df)
@@ -66,9 +68,4 @@ def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame) -> pd.DataF
     return res
 
 all_schools_df = get_chosen_info(base_url_info_per_school, all_org_numbers_df)
-all_schools_df.to_csv("all_schools.csv", index=False, header=False)
-
-# todo: nå gjør koden at jeg må hente alle 18k skoler flrst og så filtrere. Det tar lang tid å hente alle skolene med get chosen info., kanskje grov-filtrere i første request, f.eks. med parametere som "ErAktiv" og "ErSkole" for å hente færre skoler. Da kan jeg filtrere ned til de skolene jeg faktisk vil ha info om, og så hente info om dem.?
-
-
-
+all_schools_df.to_csv("all_schools_041226_1055.csv", index=False)
