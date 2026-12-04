@@ -10,9 +10,9 @@ m = fm.Map(location=Norway_coords, zoom_start=7, tiles="OpenStreetMap")
 private_vgs = fm.FeatureGroup(name="Private videregående skoler")
 offentlige_vgs = fm.FeatureGroup(name="Offentlige videregående skoler", show=False)
 nedlagte_private_vgs = fm.FeatureGroup(name="Nedlagte private videregående skoler", show=False)
-nedlagte_offentlige_vgs = fm.FeatureGroup(name="Nedlagte offentlige videregående skoler", show=False)
+nedlagte_offentlige_vgs = fm.FeatureGroup(name="Nedlagte offentlige videregående skoler")
 
-private_grunnskoler = fm.FeatureGroup(name="Private grunnskoler")
+private_grunnskoler = fm.FeatureGroup(name="Private grunnskoler", show=False)
 offentlige_grunnskoler = fm.FeatureGroup(name="Offentlige grunnskoler", show=False)
 nedlagte_private_grunnskoler = fm.FeatureGroup(name="Nedlagte private grunnskoler", show=False)
 nedlagte_offentlige_grunnskoler = fm.FeatureGroup(name="Nedlagte offentlige grunnskoler", show=False)
@@ -21,6 +21,7 @@ nedlagte_offentlige_grunnskoler = fm.FeatureGroup(name="Nedlagte offentlige grun
 def add_csv_to_feature_group(csv_file_name: str, feature_group: fm.FeatureGroup, icon_colour: str, icon_name: str):
     df = pd.read_csv(csv_file_name, comment="#")
     for _, row in df.iterrows():
+        # Teksten som vises når man klikker på markøren
         popup_text = f"""
     <div style="width: 250px">
         <h4>{row['Navn']}</h4>
@@ -28,6 +29,7 @@ def add_csv_to_feature_group(csv_file_name: str, feature_group: fm.FeatureGroup,
         <b>Elevtall:</b> {round(row["Elevtall"]) if pd.notna(row["Elevtall"]) else "Ikke registrert"}<br>
         <b>Antall ansatte:</b> {round(row["AntallAnsatte"]) if pd.notna(row["AntallAnsatte"]) else "Ikke registrert"}<br>
         <b>Oppstart:</b> {pd.to_datetime(row['OppstartsEllerStiftelsesdato']).strftime('%d.%m.%Y') if pd.notnull(row['OppstartsEllerStiftelsesdato']) else 'Ukjent'}<br>
+        <b>Nedlagt:</b> {pd.to_datetime(row['UtgaattDato']).strftime('%d.%m.%Y') if pd.notnull(row['UtgaattDato']) else 'Nei'}<br>
     </div>
 """
         fm.Marker(
