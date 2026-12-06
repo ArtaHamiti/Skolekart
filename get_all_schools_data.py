@@ -1,5 +1,6 @@
 import requests
 import pandas as pd
+from datetime import datetime
 
 # API-url'er
 base_url_all_schools = "https://data-nsr.udir.no/v4/enheter"
@@ -7,16 +8,19 @@ base_url_info_per_school = "https://data-nsr.udir.no/v4/enhet/"
 
 # Hent alle organisasjonsnummerene for alle skolene
 all_org_numbers = []
-try:  
+try:
     first_response = requests.get(base_url_all_schools)
     start_side = first_response.json()["Sidenummer"]
     pages_total = first_response.json()["AntallSider"]
     for i in range(start_side, pages_total + 1):
-        response_page = requests.get(base_url_all_schools, params={"Sidenummer":i})
+        response_page = requests.get(base_url_all_schools, params={"Sidenummer": i})
         response_page.raise_for_status()
         data = response_page.json()
         for dictionary in data["EnhetListe"]:
-            if dictionary["ErSkole"] == True: # Kun hent organisasjonsnummer for skoler
+            if (dictionary["ErSkole"] == True) & (
+                (dictionary["ErGrunnskole"] == True)
+                | (dictionary["ErVideregaaendeSkole"] == True)
+            ):  # Kun hent organisasjonsnummer for skoler, grunnskoler og vgs
                 all_org_numbers.append(dictionary["Organisasjonsnummer"])
 except requests.exceptions.RequestException as e:
     print(f"An error occurred: {e}")
@@ -25,6 +29,8 @@ all_org_numbers_df = pd.DataFrame([item for item in all_org_numbers])
 
 # Hjelpefunksjon som henter ut verdien til en gitt nøkkel fra et JSON-objekt, uavhengig av hvor dypt den ligger i strukturen
 _NOT_FOUND = object()
+
+
 def get_json_value_using_key(json_object, key: str):
     if isinstance(json_object, dict):
         if key in json_object:
@@ -35,25 +41,27 @@ def get_json_value_using_key(json_object, key: str):
                 if result is not _NOT_FOUND:
                     return result
     elif isinstance(json_object, list):
-        for item in json_object: 
+        for item in json_object:
             result = get_json_value_using_key(item, key)
             if result is not _NOT_FOUND:
                 return result
     return _NOT_FOUND
 
+
 # Funksjon som henter ut ønsket informasjon for hver skole basert på organisasjonsnummeret
-def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame) -> pd.DataFrame:
-    chosen_columns = ["Navn", "Organisasjonsnummer", "Breddegrad", "Lengdegrad", "Fylkesnummer", "ErAktiv", "UtgaattDato", "ErPrivatskole", "ErVideregaaendeSkole", "ErGrunnskole", "ErOffentligSkole", "ErSpesialskole", "Godkjenningslov", "Elevtall", "AntallAnsatte", "OppstartsEllerStiftelsesdato"]
-    res = pd.DataFrame(columns=chosen_columns)
+def get_chosen_info(base_url_info_per_school: str, org_numbers_df: pd.DataFrame, columns: list) -> pd.DataFrame:
+    res = pd.DataFrame(columns=columns)
     count = 0
-    length = len(df)
-    for school_org_number in df[0]:
+    length = len(org_numbers_df)
+    for school_org_number in org_numbers_df[0]:
         school_dict = {}
         try:
-            response_school = requests.get(base_url_info_per_school + str(school_org_number))
+            response_school = requests.get(
+                base_url_info_per_school + str(school_org_number)
+            )
             response_school.raise_for_status()  # Raise an error for bad status codes
             data = response_school.json()
-            for column in chosen_columns:
+            for column in columns:
                 result = get_json_value_using_key(data, column)
                 if result is not _NOT_FOUND:
                     school_dict[column] = result
@@ -67,5 +75,28 @@ def get_chosen_info(base_url_info_per_school: str, df: pd.DataFrame) -> pd.DataF
     res = res.sort_values(by="Navn")
     return res
 
-all_schools_df = get_chosen_info(base_url_info_per_school, all_org_numbers_df)
-all_schools_df.to_csv("all_schools_041226_1055.csv", index=False)
+chosen_columns = [
+        "Navn",
+        "Organisasjonsnummer",
+        "Breddegrad",
+        "Lengdegrad",
+        "Fylkesnummer",
+        "ErSkole",
+        "ErAktiv",
+        "UtgaattDato",
+        "ErPrivatskole",
+        "ErVideregaaendeSkole",
+        "ErGrunnskole",
+        "ErOffentligSkole",
+        "ErSpesialskole",
+        "Godkjenningslov",
+        "Elevtall",
+        "AntallAnsatte",
+        "OppstartsEllerStiftelsesdato",
+    ]
+all_schools_df = get_chosen_info(base_url_info_per_school, all_org_numbers_df, chosen_columns)
+dato = datetime.now().strftime("%d%m%Y_%H%M")
+all_schools_df.to_csv(f"alle_skoler_{dato}.csv", index=False, header=True)
+
+#def check_basic_things_about_schools(all_schools_df: pd.DataFrame) -> None:
+
