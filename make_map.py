@@ -16,7 +16,7 @@ nedlagte_offentlige_vgs = fm.FeatureGroup(
     name="Nedlagte offentlige videregående skoler", show=False
 )
 
-private_grunnskoler = fm.FeatureGroup(name="Private grunnskoler")
+private_grunnskoler = fm.FeatureGroup(name="Private grunnskoler", show=False)
 offentlige_grunnskoler = fm.FeatureGroup(name="Offentlige grunnskoler", show=False)
 nedlagte_private_grunnskoler = fm.FeatureGroup(
     name="Nedlagte private grunnskoler", show=False
@@ -24,7 +24,6 @@ nedlagte_private_grunnskoler = fm.FeatureGroup(
 nedlagte_offentlige_grunnskoler = fm.FeatureGroup(
     name="Nedlagte offentlige grunnskoler", show=False
 )
-
 
 # Generell funksjon for å legge til data fra csv-fil til en FeatureGroup
 def add_csv_to_feature_group(
@@ -49,16 +48,9 @@ def add_csv_to_feature_group(
             ),  # Velg herfra: https://fontawesome.com/icons?d=gallery
         ).add_to(feature_group)
 
-
-# add_csv_to_feature_group("privatskoler_vgs_med_manuell_fiks.csv", private_vgs, "blue", "graduation-cap")
-# add_csv_to_feature_group("privatskoler_vgs_godkjente_etter_privatskoleloven_per_2025.csv", private_vgs, "darkblue", "graduation-cap")
-# add_csv_to_feature_group("offentlige_vgs_med_manuell_fiks.csv", offentlige_vgs, "darkgreen", "graduation-cap")
-# add_csv_to_feature_group("private_grunnskoler_godkjente_etter_privatskoleloven_per_2025.csv", private_grunnskoler, "blue", "school")
-# add_csv_to_feature_group("offentlige_grunnskoler_med_manuell_fiks.csv", offentlige_grunnskoler, "green", "school")
-
-dato = "04122026_1306"
+dato = "06122026_2034"
 add_csv_to_feature_group(
-    f"aktive_private_vgs_{dato}.csv", private_vgs, "blue", "graduation-cap"
+    f"aktive_private_vgs_{dato}.csv", private_vgs, "darkblue", "graduation-cap"
 )
 add_csv_to_feature_group(
     f"aktive_offentlige_vgs_{dato}.csv", offentlige_vgs, "darkgreen", "graduation-cap"
@@ -76,12 +68,12 @@ add_csv_to_feature_group(
     "graduation-cap",
 )
 add_csv_to_feature_group(
-    f"aktive_private_grunnskoler_{dato}.csv", private_grunnskoler, "blue", "school"
+    f"aktive_private_grunnskoler_{dato}.csv", private_grunnskoler, "darkblue", "school"
 )
 add_csv_to_feature_group(
     f"aktive_offentlige_grunnskoler_{dato}.csv",
     offentlige_grunnskoler,
-    "green",
+    "darkgreen",
     "school",
 )
 add_csv_to_feature_group(
@@ -110,4 +102,6 @@ nedlagte_offentlige_grunnskoler.add_to(m)
 # Legg til lagkontroll
 fm.LayerControl(collapsed=False).add_to(m)
 
-m.save(f"test_{dato}.html")
+m.save(f"index.html")
+
+#todo: lag en main.py med main funksjon

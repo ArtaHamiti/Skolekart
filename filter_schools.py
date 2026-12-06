@@ -3,28 +3,7 @@ import pandas as pd
 from datetime import datetime
 
 # Filtrer for ulike skoler
-chosen_columns = [
-    "Navn",
-    "Organisasjonsnummer",
-    "Breddegrad",
-    "Lengdegrad",
-    "Fylkesnummer",
-    "ErAktiv",
-    "UtgaattDato",
-    "ErPrivatskole",
-    "ErVideregaaendeSkole",
-    "ErGrunnskole",
-    "ErOffentligSkole",
-    "ErSpesialskole",
-    "Godkjenningslov",
-    "Elevtall",
-    "AntallAnsatte",
-    "OppstartsEllerStiftelsesdato",
-]
-alle_skoler_df = pd.read_csv(
-    "all_schools_041226_1055.csv", sep=",", header=None, names=chosen_columns
-)
-
+alle_skoler_df = pd.read_csv("alle_skoler_06122026_1102.csv")
 dato = datetime.now().strftime("%d%m%Y_%H%M")
 # Aktive skoler
 aktive_skoler_df = alle_skoler_df[alle_skoler_df["ErAktiv"] == True]

@@ -33,5 +33,5 @@ dato = "06122026_1102"
 
 #make_missing_schools_csv(f"alle_skoler_{dato}.csv")
 
-filename = "skoler_som_mangler_koordinater_06122026_1843.csv"
-print_info_about_schools_missing_coordinates(filename)
+#filename = "skoler_som_mangler_koordinater_06122026_1843.csv"
+#print_info_about_schools_missing_coordinates(filename)

@@ -1,0 +1,1038 @@
+Navn,Organisasjonsnummer,Breddegrad,Lengdegrad,Fylkesnummer,ErSkole,ErAktiv,UtgaattDato,ErPrivatskole,ErVideregaaendeSkole,ErGrunnskole,ErOffentligSkole,ErSpesialskole,Godkjenningslov,Elevtall,AntallAnsatte,OppstartsEllerStiftelsesdato
+Abelvær skole,975269019,64.72986524442435,11.181520499375411,17.0,True,False,2020-01-01T07:08:07.11+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Agle skole,975269248,64.27875335245594,12.527179282572515,17.0,True,False,2010-11-01T23:50:46+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Agnalt skole,975280691,59.36224,11.03732,1.0,True,False,2010-11-01T23:54:07.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Akkerhaugen skole,975278581,70.79046941361281,23.416283488478825,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Algrøy skule,975287734,60.357816674560794,4.955969647994503,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Alnes skule,982605555,62.48675,5.97231,15.0,True,False,2024-12-12T01:15:17.22+00:00,False,False,True,True,False,,,,2000-08-01T00:00:00+00:00
+Alteidet skole,975268535,60.339555279041846,5.271736397696557,19.0,True,False,2012-11-02T13:39:53.187+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Alteren skole,975287106,66.30869,14.02348,18.0,True,False,2019-10-28T07:06:36.957+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Alvestad skole,974626969,68.95884283869215,16.265359396334446,19.0,True,False,2011-06-03T17:16:18.413+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Andabeløy skole,975271420,58.23209,6.67145,10.0,True,False,2010-11-01T23:51:05.75+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Andenes ungdomsskole,974053756,69.3165454389878,16.12826626936461,18.0,True,False,2012-11-02T13:34:38+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Angedalen skule,975298426,61.502240823462856,5.975920483963431,14.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1980-10-16T00:00:00+00:00
+Ankenes ungdomsskole,975288579,68.41792087718771,17.381692244549022,18.0,True,False,2011-06-03T17:21:30.747+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Arabygdi skule,975278794,59.77534758869176,7.7284948841710825,8.0,True,False,2010-11-01T23:53:28.92+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Arnøyhamn oppvekstsenter,975268624,0.0,0.0,54.0,True,False,2021-03-16T01:16:15.76+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Asak skole,974591375,0.0,0.0,1.0,True,False,2010-11-01T23:47:37.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Asdal skole,975280829,58.42967,8.70659,9.0,True,False,2010-11-01T23:54:10.703+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Askrova skule,975271870,0.0,0.0,14.0,True,False,2010-11-01T23:51:14.467+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Askøy kommune Fagavdeling skole,811618802,60.40903,5.22602,46.0,True,False,2023-11-22T01:15:15.9+00:00,False,False,True,True,False,,,,2013-01-01T00:00:00+00:00
+Atna skole,975273466,0.0,0.0,4.0,True,False,2011-06-03T17:18:12.13+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Aun skole,974626942,0.0,0.0,19.0,True,False,2011-06-03T17:16:18.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Aurdal skole,975273725,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Aure skule,974618516,62.39579,6.58868,15.0,True,False,2023-10-18T01:15:23.453+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Aurskog-Høland kommune - Haneborg skole,974583658,59.92754,11.54327,32.0,True,False,2026-08-19T02:00:00+00:00,False,False,True,True,False,,73.0,,1969-02-01T00:00:00+00:00
+Aursmoen barneskole,873603852,59.931973833077755,11.438529455344499,2.0,True,False,2011-06-03T17:08:31.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Austad skole,975278263,59.24499,9.78418,8.0,True,False,2010-11-01T23:53:19.653+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Austbø skole,975286622,0.0,0.0,18.0,True,False,2016-10-24T09:51:07.373+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Austebygd skule,975286010,60.69199,5.03287,46.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Austefjord skule,975277526,62.06479,6.31432,15.0,True,False,2021-09-30T01:16:07.153+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Austrheim skule,975276945,0.0,0.0,14.0,True,False,2010-11-01T23:52:54.033+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bakkamyra skole,975282244,63.42545,7.8632,15.0,True,False,2016-10-26T10:22:59.05+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bardal skole,974045427,0.0,0.0,18.0,True,False,2010-11-01T23:44:29.93+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Barstadvik skule,975277615,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Basisteam,989998242,0.0,0.0,15.0,True,False,2020-03-31T07:07:26.32+00:00,False,False,True,True,False,,,,2006-07-01T00:00:00+00:00
+Batalden skule,975271927,0.0,0.0,14.0,True,False,2012-11-02T13:40:26.337+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Begnadalen skole,974596512,60.64827,9.7826,34.0,True,False,2022-10-04T01:15:25.047+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Beito skule,975273660,61.24384,8.85678,5.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Berg skole,975286487,65.37117,12.19812,18.0,True,False,2026-09-21T02:00:00+00:00,False,False,True,True,False,,74.0,,1969-02-01T00:00:00+00:00
+Berg skole,974566621,0.0,0.0,19.0,True,False,2010-11-01T23:46:05.437+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bergan skole,975271307,0.0,0.0,7.0,True,False,2010-11-01T23:51:02.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bergan skole,975278069,0.0,0.0,8.0,True,False,2010-11-01T23:53:15.287+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Berger skole,975268713,0.0,0.0,7.0,True,False,2015-02-04T09:56:00.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Berglund skole,974058049,0.0,0.0,19.0,True,False,2010-11-01T23:44:33.387+00:00,False,False,True,True,False,,,,2003-05-21T00:00:00+00:00
+Bergsbygda skole,975277844,59.08514,9.72094,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bergsdalen skule,975286347,0.0,0.0,12.0,True,False,2011-06-03T17:21:04.4+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bergsmo oppvekstsenter,974564866,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Berle skule,975276678,0.0,0.0,14.0,True,False,2012-11-02T13:41:36.197+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Biristrand skole,975274713,60.99933,10.48843,34.0,True,False,2022-08-07T01:15:19.69+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Birkeland skule,975275396,0.0,0.0,11.0,True,False,2011-06-03T17:18:38.333+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Birkenlund ungdomsskole,975283038,58.47079,8.7921,9.0,True,False,2010-11-01T23:54:53.813+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjarkøy barne- og ungdomsskole,975285723,68.995734,16.53830800000003,19.0,True,False,2019-10-22T07:09:28.387+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjerka skole,975286932,66.14574,13.83963,18.0,True,False,2026-08-19T02:00:00+00:00,False,False,True,True,False,,33.0,,1969-02-01T00:00:00+00:00
+Bjoa oppvekstsenter,975281116,59.66116,5.67691,11.0,True,False,2025-09-10T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørheimsbygd skule,975298469,0.0,0.0,11.0,True,False,2011-06-03T17:22:09.057+00:00,False,False,True,True,False,,,,1980-10-24T00:00:00+00:00
+Bjørke skule,975277755,0.0,0.0,15.0,True,False,2010-11-01T23:53:08.963+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørkedal skole,975277852,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.087+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørkedal skule,975277550,0.0,0.0,15.0,True,False,2010-11-01T23:53:05.58+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørklund skole,975273865,60.46507,10.4858,5.0,True,False,2016-08-05T09:54:17.03+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørn skole,975286835,0.0,0.0,18.0,True,False,2010-11-01T23:56:06.137+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørnevatn skole,975280357,69.66637,29.99129,20.0,True,False,2019-09-04T07:06:12.913+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bjørnholt skole,991500499,0.0,0.0,3.0,True,False,2010-11-02T00:08:27.043+00:00,False,True,True,True,False,,,,2007-06-01T00:00:00+00:00
+Bjørnsgård skole,975274101,0.0,0.0,5.0,True,False,2010-11-01T23:51:57.993+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Blakstad skule,974618524,0.0,0.0,15.0,True,False,2011-06-03T17:15:44.213+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bleik skole,975288323,69.27299,15.96502,18.0,True,False,2012-11-02T13:44:10.517+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Blekken barneskule,983051855,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,2000-08-01T00:00:00+00:00
+Blokken skole,975288196,0.0,0.0,18.0,True,False,2011-06-03T17:21:26.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Blomvåg skule,975286053,60.53535,4.87999,46.0,True,False,2022-09-30T01:15:17.587+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bogen oppvekstsenter Bogen skole,975288439,0.0,0.0,18.0,True,False,2010-11-01T23:56:41.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bogen skole,975288072,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Boltås skole,975285731,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bordalen skule,975281906,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Borgtun skole Innføringsklasser,995126958,69.67667,18.9683,54.0,True,False,2021-01-12T01:16:09.657+00:00,False,False,True,True,False,,,,2010-01-01T00:00:00+00:00
+Brandal skule,975277488,0.0,0.0,15.0,True,False,2010-11-01T23:53:04.15+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Breide oppvekstsenter,875269232,64.20204,12.23724,17.0,True,False,2013-03-08T14:49:07.287+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Breivik skule,975286088,0.0,0.0,12.0,True,False,2010-11-01T23:55:53.387+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Breivikeidet skole,974566273,0.0,0.0,19.0,True,False,2010-11-01T23:45:59.553+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Brekke skule,975281531,0.0,0.0,12.0,True,False,2016-08-25T10:07:21.397+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bremsnes skole,975283569,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Broen,912436136,60.08459,10.25393,6.0,True,False,2017-12-19T10:00:41.31+00:00,False,False,True,True,False,,,,2013-08-01T00:00:00+00:00
+Brumund skole,975270769,0.0,0.0,4.0,True,False,2011-06-03T17:17:27.06+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Brusdal skule,975298493,0.0,0.0,15.0,True,False,2011-06-03T17:22:09.847+00:00,False,False,True,True,False,,,,1980-10-24T00:00:00+00:00
+Bruvik skule,975286223,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bruvoll skole,975283577,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bryggja skule,975276724,0.0,0.0,14.0,True,False,2018-09-10T10:54:48.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bryne kompetansesenter grunnskole,915867189,58.73324,5.64384,11.0,True,False,2023-08-10T01:15:22.323+00:00,False,False,True,True,False,,,,2015-08-01T00:00:00+00:00
+Brårud skole,975295044,0.0,0.0,2.0,True,False,2010-11-01T23:57:41.993+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Bråte ungdomsskole,974583739,0.0,0.0,2.0,True,False,2011-06-03T17:14:22.633+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bustrak skule,875278452,59.10874,8.88933,8.0,True,False,2016-05-24T11:11:25.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Buvollen skole,975274918,61.1907,10.30763,5.0,True,False,2018-10-04T12:34:48.133+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+By skole,974620820,0.0,0.0,16.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Byrkjelo skule,975289338,0.0,0.0,14.0,True,False,2010-11-01T23:56:56.027+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Byrte skule,974633299,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Bysheim skule,975286282,0.0,0.0,12.0,True,False,2010-11-01T23:55:57.383+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Byskogen skole,974584557,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.11+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bådalen skole,975289788,0.0,0.0,15.0,True,False,2011-06-03T17:21:43.333+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Båsmo ungdomsskole,975296903,66.33484,14.10783,18.0,True,False,2019-10-14T07:06:29.777+00:00,False,False,True,True,False,,,,1978-11-08T00:00:00+00:00
+Bærums Verk skole,974552051,0.0,0.0,2.0,True,False,2020-08-12T07:19:16.007+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
+Bø skule,974616939,0.0,0.0,15.0,True,False,2010-11-01T23:48:44.69+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bøen skole,974548372,0.0,0.0,8.0,True,False,2012-11-02T13:35:18.613+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bøfjorden skule,975283836,63.02712,8.40442,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Bøkestua skole,973576127,0.0,0.0,7.0,True,False,2011-06-03T17:10:59.277+00:00,False,False,True,True,False,,,,1993-08-01T00:00:00+00:00
+Bøstrand skole,975288501,68.39482,16.84706,18.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dagali og Skurdalen oppvekstsenter,975284913,60.47844,8.29812,33.0,True,False,2025-05-28T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dalabrekka skole,975277208,63.12282,7.72441,15.0,True,False,2023-01-03T01:15:19.193+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dale skule,974007800,0.0,0.0,15.0,True,False,2010-11-01T23:44:22.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dale ungdomsskule,975289931,0.0,0.0,12.0,True,False,2010-11-01T23:57:09.493+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Dalen skule,975273504,0.0,0.0,4.0,True,False,2011-06-03T17:18:12.593+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dalheim skole,875274732,0.0,0.0,5.0,True,False,2011-06-03T17:09:03.177+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dalsbygda skule,975277798,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dalsgrenda skole,975287084,66.24875,13.99432,18.0,True,False,2019-02-13T10:16:41.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Daltun skole,975299775,0.0,0.0,20.0,True,False,2020-01-01T07:08:21.563+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
+Daugstad skule,975284239,0.0,0.0,15.0,True,False,2011-06-03T17:20:39.553+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Den Kulturelle Skolesekken,991750134,59.22181,10.30015,7.0,True,False,2017-01-09T11:04:09.523+00:00,False,False,True,True,False,,,,2007-09-01T00:00:00+00:00
+Deset oppvekstsenter Avdeling skole,975273423,0.0,0.0,4.0,True,False,2018-10-04T10:54:00.63+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Disenå skole,975273032,0.0,0.0,4.0,True,False,2019-09-25T07:09:34.2+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dolva skole,975278050,0.0,0.0,8.0,True,False,2010-11-01T23:53:15.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dovre skole,975274691,61.9861,9.24889,34.0,True,False,2021-08-03T01:16:36.4+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dragsten oppvekstsenter avd skole,975282902,0.0,0.0,16.0,True,False,2012-11-02T13:42:59.537+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Drangedal ungdomsskole,975278417,0.0,0.0,8.0,True,False,2016-02-23T10:02:12.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dverberg/saura skole,975288307,0.0,0.0,18.0,True,False,2012-11-02T13:44:10.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dyfjord skole,975280144,0.0,0.0,20.0,True,False,2010-11-01T23:53:55.85+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dypvåg skole,974612968,58.62667,9.04778,42.0,True,False,2025-04-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Dæhli skole,975270653,60.79423,10.75801,4.0,True,False,2011-06-03T17:17:25.66+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ebbestad skole,974561859,59.62727,10.39648,7.0,True,False,2015-02-04T09:56:02.877+00:00,False,False,True,True,False,,,,1984-08-01T00:00:00+00:00
+Efjord skole,975288471,0.0,0.0,18.0,True,False,2010-11-01T23:56:42.503+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Egen Funksjon Skoletilbud,987907258,0.0,0.0,2.0,True,False,2010-11-02T00:06:06.75+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Eide skole,975275159,59.28124,5.29437,11.0,True,False,2022-09-08T01:15:31.577+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eidebakken ungdomsskole,975285219,0.0,0.0,19.0,True,False,2010-11-01T23:55:38.683+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eidslandet skule,975286320,60.73485,5.79991,12.0,True,False,2011-06-03T17:21:04.07+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eidså skule,975277291,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eikeland skule,875275682,0.0,0.0,11.0,True,False,2016-02-10T09:51:22.023+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eikesdal skole,975284301,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eikli skole,975284638,60.15935,10.25761,6.0,True,False,2019-02-25T11:50:36.33+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eiksund skule,975277445,0.0,0.0,15.0,True,False,2010-11-01T23:53:03.73+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eineåsen skole,920841716,59.94294,10.50949,30.0,True,False,2023-02-02T01:15:15.49+00:00,False,False,True,True,False,,,,2018-08-01T00:00:00+00:00
+Ekerhovd skule,975287718,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ekholt barne- og ungdomsskole,980075230,0.0,0.0,1.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ekrom skole,975294927,61.13848,10.44762,5.0,True,False,2019-09-06T07:13:44.573+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Elevassistent - Vikarer - Grunnskolen,989435051,59.20791,9.60637,8.0,True,False,2010-11-02T00:07:28.197+00:00,False,False,True,True,False,,,,2005-01-01T00:00:00+00:00
+Elgå oppvekstsenter,875273612,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Elsfjord oppvekstsenter skole,975286746,66.10317,13.54379,18.0,True,False,2021-10-10T01:16:22.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Eltoft skole,975288730,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Elvetun skole,978608523,0.0,0.0,20.0,True,False,2017-09-11T10:07:31.583+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Elvevoll skole,974063069,69.34194,19.96593,19.0,True,False,2010-11-01T23:44:35.827+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Enebakk ungdomsskole,975272656,59.76489,11.14971,2.0,True,False,2019-01-04T14:11:35.337+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Engelsvika skole,875296612,0.0,0.0,20.0,True,False,2012-11-02T13:32:17.747+00:00,False,False,True,True,False,,,,1978-10-19T00:00:00+00:00
+Engjom skule,975274225,0.0,0.0,5.0,True,False,2016-08-10T10:34:36.523+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Erdal ungdomsskole,975292851,0.0,0.0,12.0,True,False,2010-11-01T23:57:33.217+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Erevik og Kvarven skule,975292843,0.0,0.0,12.0,True,False,2010-11-01T23:57:33.023+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Erikstad oppvekstsenter Avdeling skole,974628481,0.0,0.0,18.0,True,False,2019-08-08T10:45:35.067+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Erkleiv skole,975290670,0.0,0.0,10.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1971-12-30T00:00:00+00:00
+Ervik skole,974626926,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Espevik skule,975275191,59.33763,5.67668,11.0,True,False,2010-11-01T23:52:21.523+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Espevær skule,975281248,0.0,0.0,12.0,True,False,2020-08-27T07:18:40+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagerenget skole,875282522,0.0,0.0,16.0,True,False,2016-08-26T10:03:01.047+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagerlund skole,975273822,60.40316,10.53448,5.0,True,False,2016-08-05T09:54:14.757+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagernes barneskole,875286382,68.41266,17.43929,18.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagernes skole,975270610,60.97305,10.77686,34.0,True,False,2022-09-25T01:16:19.353+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagernes skole,975285413,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagertun skole,975273970,0.0,0.0,5.0,True,False,2011-06-03T17:18:19.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fagstab Oppvekst skole,988983918,0.0,0.0,11.0,True,False,2012-01-03T09:34:19.617+00:00,False,False,True,True,False,,,,2005-01-01T00:00:00+00:00
+Falkensten skole,974605716,0.0,0.0,7.0,True,False,2011-06-03T17:15:18.34+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Farsund ungdomsskole,973839934,58.09233,6.79505,10.0,True,False,2010-11-01T23:44:00.24+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Fauske mottaksskole,934292766,67.26665,15.40844,18.0,True,False,2025-09-11T02:00:00+00:00,False,False,True,True,False,,,,2023-11-15T00:00:00+00:00
+Fauskeeidet skole,974628473,0.0,0.0,18.0,True,False,2011-06-03T17:16:22.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fauskevåg skole,981428307,0.0,0.0,19.0,True,False,2011-06-03T17:24:53.73+00:00,False,False,True,True,False,,,,2000-01-01T00:00:00+00:00
+Feen skole,975271129,59.18784,10.30998,7.0,True,False,2017-01-09T11:04:02.23+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Felle skule,975278697,0.0,0.0,8.0,True,False,2013-01-22T09:25:36.157+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fellesfunksjoner Grunnskolen,889649852,0.0,0.0,5.0,True,False,2010-11-01T23:42:42.18+00:00,False,False,True,True,False,,,,2006-01-01T00:00:00+00:00
+Fellesfunksjoner Grunnskolen,989620134,59.66511,9.64665,6.0,True,False,2013-11-15T09:30:31.727+00:00,False,False,True,True,False,,,,2006-01-01T00:00:00+00:00
+Fellesfunksjoner Skolene,993784591,59.56007,9.26059,8.0,True,False,2014-03-07T09:45:06.793+00:00,False,False,True,True,False,,,,2009-01-01T00:00:00+00:00
+Fellestenester Oppvekst,990132798,0.0,0.0,14.0,True,False,2010-11-02T00:07:46+00:00,False,False,True,True,False,,,,2006-01-01T00:00:00+00:00
+Fen skole,874608602,59.2721,9.30354,8.0,True,False,2010-11-01T23:41:35.027+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Festo skule,975285987,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fevik Maritime Leirskole,973812661,58.3714,8.6763,9.0,True,False,2010-11-01T23:43:56.823+00:00,False,False,True,True,False,,,,1998-08-18T00:00:00+00:00
+Fevåg/Hasselvika skole,975282465,63.63829,9.84591,50.0,True,False,2025-09-18T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Feøy skole,975274977,0.0,0.0,11.0,True,False,2010-11-01T23:52:13.777+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fiane skule,975283054,0.0,0.0,9.0,True,False,2019-08-02T10:39:42.417+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fikkan skole,975269000,0.0,0.0,17.0,True,False,2010-11-01T23:50:42.277+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fiksdal oppvekstsenter,975284190,62.61732,6.85761,15.0,True,False,2022-10-12T01:15:28.547+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Filtvet skole,875285122,59.56892,10.60653,6.0,True,False,2017-09-11T10:36:10.02+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Finnbrauten ungdomsskole,975294641,0.0,0.0,18.0,True,False,2010-11-01T23:57:36.88+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Finstad skole,975272281,60.28651,11.24116,2.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fiplingdal skole,975286770,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fiskarstrand skule,975277135,62.43889,6.27594,15.0,True,False,2022-10-19T01:15:17.193+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjaler ungdomsskule,975276449,61.36098,5.39446,46.0,True,False,2022-01-01T01:16:11.797+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjell skule,975287637,0.0,0.0,12.0,True,False,2010-11-01T23:56:23.083+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjellbrott ungdomsskole,975318664,0.0,0.0,6.0,True,False,2010-11-01T23:58:21.143+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Fjelldal barneskole,974592762,0.0,0.0,18.0,True,False,2018-10-30T10:32:04.733+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjone skule,975278700,0.0,0.0,8.0,True,False,2018-10-29T11:44:19.31+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjordgard skole,975285391,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjågesund skule,975278662,0.0,0.0,8.0,True,False,2010-11-01T23:53:26.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjæra skule,975281043,0.0,0.0,12.0,True,False,2010-11-01T23:54:14.377+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjære ungdomsskole,994948709,0.0,0.0,9.0,True,False,2020-08-12T07:19:52.277+00:00,False,False,True,True,False,,,,2010-01-01T00:00:00+00:00
+Fjørtoft skule,975284174,0.0,0.0,15.0,True,False,2010-11-01T23:55:15.943+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fjørå skule,975277771,0.0,0.0,15.0,True,False,2010-11-01T23:53:09.46+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Flatene skule,979951027,61.44873,5.83755,46.0,True,False,2026-09-17T02:00:00+00:00,False,False,True,True,False,,253.0,,1997-08-01T00:00:00+00:00
+Flatøy skule,975286142,0.0,0.0,12.0,True,False,2010-11-01T23:55:54.413+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fleinvær skole,974545403,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Flem barneskule,975284166,62.67577,6.26504,15.0,True,False,2024-11-01T01:15:19.367+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Flisa skole,975273164,60.61039,12.01943,34.0,True,False,,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Flora oppvekstsenter skole,975279510,0.0,0.0,50.0,True,False,2021-08-19T01:16:21.967+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Floren skole,975280462,59.02983,11.03072,30.0,True,False,2021-08-26T01:16:16.743+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Foldrøy skule,875281232,59.79557,5.30501,46.0,True,False,2025-09-24T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Folkvang skole,974591391,59.1125,11.40359,1.0,True,False,2019-08-27T07:05:50.117+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Follestaddalen skule,975277682,0.0,0.0,15.0,True,False,2010-11-01T23:53:08.033+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fon skole,975294803,0.0,0.0,7.0,True,False,2010-11-01T23:57:38.733+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Fortun skule,975276309,0.0,0.0,14.0,True,False,2010-11-01T23:52:43.13+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fossen skole,975279650,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fossheim skole,975280330,0.0,0.0,20.0,True,False,2017-10-02T10:14:07.003+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frankmotunet skole Tyrilistiftelsen,982384931,0.0,0.0,4.0,True,False,2013-01-22T09:31:59.913+00:00,False,False,True,True,False,,,,2000-08-01T00:00:00+00:00
+Fredly skole,975285626,0.0,0.0,19.0,True,False,2013-01-22T09:27:16.64+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fresvik skule,975276120,0.0,0.0,14.0,True,False,2020-10-12T07:21:05.453+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frisvoll skole,974747855,0.0,0.0,15.0,True,False,2010-11-01T23:49:56.137+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frogner skole,975272761,60.02502,11.10353,2.0,True,False,2016-04-06T09:48:17.453+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frol barnehage,921246099,63.74794,11.32028,50.0,True,False,2018-08-28T10:07:59.713+00:00,False,False,True,True,False,,,,2018-08-01T00:00:00+00:00
+Frol ungdomsskole,976976053,0.0,0.0,17.0,True,False,2016-09-13T09:47:10.927+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Froland ungdomsskole,974583291,0.0,0.0,9.0,True,False,2010-11-01T23:46:51.467+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frøysland skule,975276562,0.0,0.0,46.0,True,False,2022-10-16T01:15:19.223+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frøystad skule,974616793,0.0,0.0,15.0,True,False,2010-11-01T23:48:42.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Frøystvet skole,974584565,59.06171,10.04777,7.0,True,False,2018-01-08T11:12:19.377+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Furu skole,975270726,0.0,0.0,4.0,True,False,2010-11-01T23:50:51.557+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Furu skule,975283690,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Fykse skule,973954016,0.0,0.0,12.0,True,False,2010-11-01T23:44:15.69+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Førde skule,987848928,0.0,0.0,12.0,True,False,2012-11-02T13:50:07.757+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Gamle Ullerål/honerud skole,975320170,60.1811,10.26347,6.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Garmo skule,975274608,61.8555,8.79445,5.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Garnes skole,975279324,63.74,11.75981,50.0,True,False,2022-10-04T01:15:33.38+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Garvik skole,975272990,60.42213,11.64386,34.0,True,False,2024-08-02T01:15:10.493+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gausetangen skole,975268659,0.0,0.0,7.0,True,False,2012-11-02T13:39:54.66+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gausvik skole,974626799,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Geilo skole,975284883,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjemnes skole,975283631,0.0,0.0,15.0,True,False,2010-11-01T23:55:04.51+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjerdsvika skule,975277321,0.0,0.0,15.0,True,False,2020-10-01T07:20:19.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjerstad skule,975283062,0.0,0.0,9.0,True,False,2019-08-02T10:39:43.543+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjerøy skole,975287270,0.0,0.0,18.0,True,False,2022-09-09T01:15:20.803+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjesvær skole,975279987,0.0,0.0,20.0,True,False,2020-10-22T07:18:49.557+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjeving skole,975283097,0.0,0.0,9.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gjøvdal oppvekstsenter,975283321,0.0,0.0,9.0,True,False,2010-11-01T23:54:59.79+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Glesnes skule,975287823,0.0,0.0,12.0,True,False,2020-01-01T07:12:08.73+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Glåmos skole,975282767,62.67183,11.42784,50.0,True,False,2026-10-05T02:00:00+00:00,False,False,True,True,False,,10.0,,1969-02-01T00:00:00+00:00
+Godfjord skole,975285790,0.0,0.0,19.0,True,False,2010-11-01T23:55:47.247+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gol ungdomsskule,875284762,0.0,0.0,6.0,True,False,2016-09-28T10:11:22.707+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gomalandet skole,975277216,63.12241,7.75023,15.0,True,False,2023-01-03T01:15:23.267+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gommerud skole,974552094,59.93014,10.48109,2.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1971-12-30T00:00:00+00:00
+Gran kommune Grymyr oppvekstsenter skole,975273814,60.34051,10.40971,34.0,True,False,2025-09-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gran skole,874590312,59.94449,10.89765,3.0,True,False,2017-09-28T11:20:08.187+00:00,False,False,True,True,False,,,,1978-12-01T00:00:00+00:00
+Grande/garten skole,975282406,63.68492,9.65956,16.0,True,False,2010-11-01T23:54:42.507+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Grasmyr ungdomsskole,975295818,59.03037,9.7022,38.0,True,False,2021-09-10T01:16:12.587+00:00,False,False,True,True,False,,,,1977-10-20T00:00:00+00:00
+Grefstad skole,975282732,63.04788,9.71377,16.0,True,False,2013-03-08T14:49:01.283+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Grendi skule,975289400,0.0,0.0,9.0,True,False,2010-11-01T23:56:57.57+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Grinder skole,975273148,0.0,0.0,4.0,True,False,2010-11-01T23:51:38.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Grindløkken skole,975271269,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Gruben ungdomsskole,975290751,66.32027,14.19805,18.0,True,False,2019-10-28T07:06:37.78+00:00,False,False,True,True,False,,,,1971-12-30T00:00:00+00:00
+Grunnskole-Introsenteret,919538104,0.0,0.0,2.0,True,False,2020-10-01T07:18:58.783+00:00,False,False,True,True,False,,,,2017-08-01T00:00:00+00:00
+Grunnskolen,973852426,0.0,0.0,10.0,True,False,2010-11-01T23:44:01+00:00,False,False,True,True,False,,,,2001-11-14T00:00:00+00:00
+Grytestranda skule,975284123,0.0,0.0,15.0,True,False,2012-11-02T13:43:14.36+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Grønfjelldal skole,975286991,0.0,0.0,18.0,True,False,2010-11-01T23:56:09.32+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Grøtvedt ungdomsskole,975289087,59.58925,11.1789,1.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Guddal skule,975276473,0.0,0.0,14.0,True,False,2020-08-04T07:20:38.657+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hafslund skole,990494002,59.27147,11.14222,1.0,True,False,2016-06-01T09:45:36.083+00:00,False,False,True,True,False,,,,2006-04-01T00:00:00+00:00
+Haga skole,974560976,59.58649,10.21207,38.0,True,False,2023-08-02T01:15:32.32+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hagen skole,975272591,60.13296,10.81409,30.0,True,False,2021-08-27T01:16:20.68+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Halmstad ungdomsskole,975280799,59.3805,10.74498,1.0,True,False,2011-06-03T17:19:48.8+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Halsa barne- og ungdomsskule,974598000,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Halsnøy skule,975275310,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hammartun barneskole,975274829,61.11284,10.46341,5.0,True,False,2011-06-03T17:18:30.583+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hamre skule,975286258,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Harangsfjord oppvekstsenter,875286412,0.0,0.0,18.0,True,False,2010-11-01T23:42:06.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Harestad skole 5-10,935496187,59.00262,5.62848,11.0,True,False,2025-09-10T02:00:00+00:00,False,False,True,True,False,,,,2025-05-13T00:00:00+00:00
+Harpefoss skule,975274381,61.56904,9.8465,34.0,True,False,2024-09-18T01:15:16.007+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Harstad kommune Bergseng barneskole,974626918,0.0,0.0,55.0,True,False,2026-10-27T01:00:00+00:00,False,False,True,True,False,,271.0,,1969-02-01T00:00:00+00:00
+Harstad ungdomsskole,974626888,0.0,0.0,19.0,True,False,2011-06-03T17:16:17.31+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hasla skole,975273245,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hauan oppvekstsenter Avdeling skole,874628522,0.0,0.0,18.0,True,False,2019-08-08T10:45:33.897+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Hauge skole,975275949,0.0,0.0,11.0,True,False,2012-11-02T13:41:24.557+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hauge skole,975275051,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hauge skule,975281566,0.0,0.0,12.0,True,False,2011-06-03T17:19:56.98+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hauge skule,875286242,0.0,0.0,12.0,True,False,2016-09-14T10:04:36.667+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Haugland skole,974738090,60.44806,5.40026,12.0,True,False,2018-10-04T11:01:33.5+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Haugtun skole,975272737,60.00042,11.31622,30.0,True,False,2021-09-02T01:16:23.55+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hauka og Soknedal Oppvekstområde avd Hauka skole,975282813,0.0,0.0,16.0,True,False,2011-06-03T17:20:23.237+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Haukland skole,975288676,0.0,0.0,18.0,True,False,2012-11-02T13:44:14.073+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Haukås-Lurås skole,974548380,0.0,0.0,8.0,True,False,2012-11-02T13:35:18.847+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Havdal skole,975282694,0.0,0.0,16.0,True,False,2010-11-01T23:54:47.503+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Heddal ungdomsskole,975290522,59.5696,9.21115,40.0,True,False,2026-09-30T02:00:00+00:00,False,False,True,True,False,,98.0,,1965-12-31T00:00:00+00:00
+Heggebø skule,975273652,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Heggen skole,975284549,0.0,0.0,6.0,True,False,2011-06-03T17:20:43.593+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hegglandsdalen barneskule,975282120,60.22802,5.53977,46.0,True,False,2021-10-12T01:17:10.23+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hegle skole,975279359,0.0,0.0,17.0,True,False,2010-11-01T23:53:41.047+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Heia skole,993288098,0.0,0.0,11.0,True,False,2011-05-16T09:07:32.823+00:00,False,False,True,True,False,,,,2008-08-01T00:00:00+00:00
+Heia skole,976828410,0.0,0.0,11.0,True,False,2011-06-03T17:23:28.177+00:00,False,False,True,True,False,,,,1996-01-01T00:00:00+00:00
+Helgeland Ungdomssenter,989382888,66.0162,12.60306,18.0,True,False,2010-11-02T00:07:24.623+00:00,False,False,True,True,False,,,,2006-01-01T00:00:00+00:00
+Helgen skole,974608596,0.0,0.0,8.0,True,False,2010-11-01T23:48:23.953+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Helgøya skole,975270696,0.0,0.0,4.0,True,False,2011-06-03T17:17:26.267+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Helland skule,975284077,62.60904,6.46211,15.0,True,False,2010-11-01T23:55:13.797+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hellevik skule,975276457,0.0,0.0,14.0,True,False,2011-06-03T17:18:52.65+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Helstad skule,974617978,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Henda skole,975289370,0.0,0.0,15.0,True,False,2017-10-09T10:52:00.653+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Henseid skule,975278433,0.0,0.0,8.0,True,False,2011-06-03T17:19:17.243+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Herad skule,875288962,60.69981,9.01418,6.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Herand skule,875281682,0.0,0.0,12.0,True,False,2010-11-01T23:41:58.253+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hersleb skole,974590573,0.0,0.0,3.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Herstad skole,975271315,59.23655,10.40899,38.0,True,False,2021-09-07T01:16:58.457+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hervik skule,975275213,0.0,0.0,11.0,True,False,2010-11-01T23:52:21.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hestmannøy skole,875287222,0.0,0.0,18.0,True,False,2010-11-01T23:42:06.86+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hestvik skole,975288374,0.0,0.0,18.0,True,False,2010-11-01T23:56:41.007+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hildre skule,975284131,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hillestad skole,975298531,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1980-10-30T00:00:00+00:00
+Hillesøyskolen Kattfjord skole,974566338,69.58181,18.27521,55.0,True,False,2026-10-13T02:00:00+00:00,False,False,True,True,False,,11.0,,1969-02-01T00:00:00+00:00
+Hjartdal skule (avd. Gvammen),976668464,0.0,0.0,8.0,True,False,2013-11-12T09:26:15+00:00,False,False,True,True,False,,,,1996-01-01T00:00:00+00:00
+Hjartdal skule (avd.Kyrkjekrinsen),875278592,0.0,0.0,8.0,True,False,2019-09-16T07:06:54.96+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hjartå skule,975277518,0.0,0.0,15.0,True,False,2010-11-01T23:53:05.127+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hjellvik skule,975286231,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hjelme oppvekstsenter,975320189,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1990-08-01T00:00:00+00:00
+Hjelme oppvekstsenter,875286102,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hjelset skole,973994670,0.0,0.0,15.0,True,False,2010-11-01T23:44:20.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hjuksebø skole og barnehage,975278573,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hofmoen skole,974583690,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hogsnes skole,975315207,59.26683,10.35684,7.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1989-08-01T00:00:00+00:00
+Holand skole,975288250,68.64439,15.2739,18.0,True,False,2020-10-21T07:20:12.81+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Holdhus skule,875282042,0.0,0.0,12.0,True,False,2016-09-22T09:50:55.873+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Holmedal skule,974615487,0.0,0.0,14.0,True,False,2010-11-01T23:48:41.33+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Holt skole,975283127,58.60933,8.87672,42.0,True,False,2025-04-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Holt ungdomsskole,974576090,0.0,0.0,4.0,True,False,2018-09-05T10:54:57.13+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Holvik skule,974573229,0.0,0.0,14.0,True,False,2018-09-10T10:54:52.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Holvika ungdomsskole,974548860,0.0,0.0,9.0,True,False,2010-11-01T23:45:16.117+00:00,False,False,True,True,False,,,,1981-10-27T00:00:00+00:00
+Horpestad skule,975275779,58.75529,5.5869,11.0,True,False,2024-10-01T01:15:21.693+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Horstad skule,975276627,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hovedgården skole Børsholmen,973601989,0.0,0.0,2.0,True,False,2020-01-01T07:09:31.99+00:00,False,False,True,True,False,,,,1992-08-01T00:00:00+00:00
+Hovet Grendeskole,975298663,59.10553,9.68147,8.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1981-10-19T00:00:00+00:00
+Hovet skole,975284905,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hovin skole,974589826,0.0,0.0,3.0,True,False,2010-11-01T23:47:14.06+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Huglo skule,974563460,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hundeidvik skule,974618532,62.38193,6.42559,15.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hunsfoss skole,875271482,58.25947,7.97058,42.0,True,False,2022-11-15T01:21:14.877+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hurdal ungdomsskole,975272176,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Husby skule,975283720,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Husjord skole,975288145,0.0,0.0,18.0,True,False,2010-11-01T23:56:36.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Husvika skole,976834127,0.0,0.0,18.0,True,False,2016-09-29T10:12:15.157+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Husvær skole,975286533,0.0,0.0,18.0,True,False,2011-06-03T17:21:06.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Husøy skole,975271226,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hvaler ungdomsskole,975300080,59.07164,10.94278,30.0,True,False,2021-08-26T01:16:09.213+00:00,False,False,True,True,False,,,,1987-08-01T00:00:00+00:00
+Hvasser barneskole,974607557,59.076,10.44087,7.0,True,False,2010-11-01T23:48:23.163+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hylestad skule,974613484,0.0,0.0,9.0,True,False,2019-09-17T07:06:59.87+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Håland skole,975275558,58.85962,5.58253,11.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Håland skole,975275116,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hårkollen skole,975296776,0.0,0.0,7.0,True,False,2010-11-01T23:57:50.287+00:00,False,False,True,True,False,,,,1978-10-25T00:00:00+00:00
+Håstein skole,974738430,0.0,0.0,12.0,True,False,2011-06-03T17:16:42.533+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Håvik skule,975281256,0.0,0.0,12.0,True,False,2010-11-01T23:54:17.45+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hølen skole,875272152,59.54076,10.73891,2.0,True,False,2012-11-02T13:31:56.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Hønefoss skole,975284484,0.0,0.0,6.0,True,False,2020-08-28T07:21:58.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Høre skule,974597098,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ibestad ungdomsskole,975290468,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Iddevang skole,974591413,0.0,0.0,1.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Idse skole,976828429,58.9764,5.96588,11.0,True,False,2011-06-03T17:23:28.327+00:00,False,False,True,True,False,,,,1996-01-01T00:00:00+00:00
+Ihle skole,975274039,0.0,0.0,5.0,True,False,2017-10-02T10:21:31.707+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ikjefjord skule,975288889,0.0,0.0,14.0,True,False,2010-11-01T23:56:48.81+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Imsland skule,974618095,59.48758,5.98309,11.0,True,False,2025-09-10T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Indre Arna skule,974738163,60.42213,5.46968,12.0,True,False,2016-03-14T13:25:37.087+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ingøy skole,975280004,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Innbygda skole,974624982,0.0,0.0,16.0,True,False,2010-11-01T23:49:12.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Innfjorden skole,974747863,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Innset skole,975282716,0.0,0.0,16.0,True,False,2017-09-11T10:24:27.44+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Innsmøla barneskole,975282260,0.0,0.0,15.0,True,False,2017-10-24T10:53:45.467+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Innstranda skule,973953958,0.0,0.0,12.0,True,False,2010-11-01T23:44:14.693+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Instedalen skule,975276635,0.0,0.0,14.0,True,False,2010-11-01T23:52:49.147+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jakobsnes oppvekstsenter,975280314,69.7327,30.12986,54.0,True,False,2023-08-02T01:15:21.737+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jara skole,975273172,60.55378,12.00411,34.0,True,False,2025-02-07T01:15:13.083+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jarfjord oppvekstsenter,975280306,69.67403,30.44338,54.0,True,False,2021-09-08T01:16:27.503+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jarnes skule,974618540,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.087+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jennestad skole,875288202,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jondalen skole,975284662,59.70461,9.52022,33.0,True,False,2026-09-12T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jordalen skule,975281841,0.0,0.0,12.0,True,False,2010-11-01T23:54:31.427+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Junkerdal skole,975287424,0.0,0.0,18.0,True,False,2010-11-01T23:56:18.957+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Justvik og Erklev skole,988157554,0.0,0.0,10.0,True,False,2010-11-02T00:06:28.917+00:00,False,False,True,True,False,,,,2005-01-01T00:00:00+00:00
+Jåren-Råbygda oppvekstsenter avd skole,974563231,63.25318,9.97261,50.0,True,False,2026-05-02T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jølstad skole,975270785,0.0,0.0,4.0,True,False,2011-06-03T17:17:27.38+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jørstad skule,975275337,0.0,0.0,11.0,True,False,2010-11-01T23:52:23.483+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jøsenfjorden skule,975275442,0.0,0.0,11.0,True,False,2014-11-20T10:46:25.523+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jøsneset skule,975275426,0.0,0.0,11.0,True,False,2014-11-20T10:46:24.627+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Jøssund skole,981659600,0.0,0.0,17.0,True,False,2010-11-02T00:02:16.29+00:00,False,False,True,True,False,,,,1998-08-01T00:00:00+00:00
+Kabelvåg ungdomsskole,974558653,68.21688,14.46592,18.0,True,False,2022-01-04T01:15:50.423+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Kalstad skole,975278360,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kalvskinnet skole,975278913,0.0,0.0,16.0,True,False,2020-07-06T07:20:34.05+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kambo skole,975280403,59.46886,10.69163,1.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kamøyvær oppvekstsenter Avdeling skole,975280063,71.0491,25.90541,20.0,True,False,2010-11-01T23:53:54.62+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Karasjok ungdomsskole,974599422,0.0,0.0,20.0,True,False,2010-11-01T23:48:07.123+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Karlebotn skole,975280276,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Karlsvika Alternative skole,976643216,0.0,0.0,7.0,True,False,2020-01-01T07:13:37.413+00:00,False,False,True,True,False,,,,1996-01-01T00:00:00+00:00
+Karlsøy skole,974568977,0.0,0.0,19.0,True,False,2010-11-01T23:46:13.177+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Karstad skule,975276589,61.42672,5.71113,46.0,True,False,2021-09-23T01:16:54.167+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kasfjord skole,974626934,0.0,0.0,19.0,True,False,2011-06-03T17:16:17.943+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kautokeino barneskole,975279685,69.0118,23.04332,54.0,True,False,2022-05-29T01:15:12.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kiberg oppvekstsenter avd skole,975279642,70.28688,30.99283,20.0,True,False,2010-11-01T23:53:46.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kilde skole,975270602,60.94196,10.69126,4.0,True,False,2017-09-20T10:52:59.617+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kilebygda skole,975295869,59.10522,9.43196,8.0,True,False,2012-11-02T13:44:51.707+00:00,False,False,True,True,False,,,,1977-10-21T00:00:00+00:00
+Kilen skole,975273180,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkeby oppvekstsenter,975273296,0.0,0.0,4.0,True,False,2020-09-11T07:20:44.993+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkeby skole,975272583,60.10168,10.88335,32.0,True,False,2026-06-03T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkekretsen skole,975273482,0.0,0.0,4.0,True,False,2011-06-03T17:18:12.29+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkenes ungdomsskole,996216608,69.72345,30.05829,54.0,True,False,2023-10-03T01:15:30.6+00:00,False,False,True,True,False,,,,2011-01-01T00:00:00+00:00
+Kirkenær skole,975273105,0.0,0.0,4.0,True,False,2010-11-01T23:51:38.01+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkeskolen,875284622,0.0,0.0,6.0,True,False,2019-02-25T11:50:39.047+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kirkhaugen skole,974627922,67.2969,14.41209,18.0,True,False,2010-11-01T23:49:20.313+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Kjeldebotn skole,975288498,0.0,0.0,18.0,True,False,2020-01-01T07:12:42.133+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kjella skole,914063019,65.10463,11.99829,18.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,2014-08-01T00:00:00+00:00
+Kjerkekretsen skole,975272184,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kjerstad/tjeldnes barneskole,975288021,0.0,0.0,18.0,True,False,2010-11-01T23:56:34.487+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kjækan skole,975268543,0.0,0.0,19.0,True,False,2017-10-16T10:05:12.61+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kjølsdalen skule,975276902,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kjønås skole,975274306,61.55035,10.28145,5.0,True,False,2011-06-03T17:18:23.84+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Klokkerholmen Leirskole,985614040,0.0,0.0,8.0,True,False,2011-06-03T17:25:57.157+00:00,False,False,True,True,False,,,,2003-01-01T00:00:00+00:00
+Klokkeråsen skole,975271188,59.3046,10.44252,7.0,True,False,2010-11-01T23:51:00.013+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Klovholt oppvekstsenter avd skole,994432109,0.0,0.0,8.0,True,False,2012-11-02T13:52:32.763+00:00,False,False,True,True,False,,,,2009-08-01T00:00:00+00:00
+Klovholt skole,975278107,0.0,0.0,8.0,True,False,2010-11-01T23:53:16.163+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kløve skule,975281914,0.0,0.0,12.0,True,False,2016-09-22T09:50:39.177+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kløvheim skule,875285912,60.65802,5.34364,46.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Knapstad skole,974631865,0.0,0.0,1.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Knarrevik skule,975287645,0.0,0.0,12.0,True,False,2019-10-01T07:07:37.47+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kolbeinsvik skule,975287890,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kolstad skole,975290743,63.36834,10.35204,16.0,True,False,2018-10-25T10:27:58.287+00:00,False,False,True,True,False,,,,1971-12-30T00:00:00+00:00
+Kongsberg Daghjem og Treningsskole,979352379,0.0,0.0,6.0,True,False,2010-11-02T00:01:08.81+00:00,False,False,True,True,False,,,,1997-03-01T00:00:00+00:00
+Kongsfjord skole,975280217,0.0,0.0,20.0,True,False,2010-11-01T23:53:56.953+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kongsmo oppvekstsenter,975269167,0.0,0.0,17.0,True,False,2010-11-01T23:50:44.93+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kongsvik skole,975288056,68.56541,16.27525,54.0,True,False,2023-09-27T01:15:14.727+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kongsvinger Sentralskole,874576042,0.0,0.0,4.0,True,False,2011-06-03T17:08:42.95+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kongsvinger ungdomsskole,920782310,60.19105,12.01399,4.0,True,False,2018-08-28T10:55:57.543+00:00,False,False,True,True,False,,,,2018-04-27T00:00:00+00:00
+Korsbakken skole,974747901,0.0,0.0,15.0,True,False,2010-11-01T23:49:57.02+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Korsfjord oppvekstsenter Avdeling skole,974065096,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Korshamn skole,975271749,0.0,0.0,10.0,True,False,2010-11-01T23:51:12.53+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kosmo oppvekstsenter Avdeling skole,975289524,0.0,0.0,18.0,True,False,2016-09-06T10:18:57.48+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Kragerø skole,975278395,58.86714,9.40887,8.0,True,False,2010-11-01T23:53:22.403+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kroer skole,974603225,59.63307,10.84756,30.0,True,False,2023-09-24T01:15:23.823+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kråkvåg skole,975282384,0.0,0.0,16.0,True,False,2010-11-01T23:54:42.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kunes skole,975280160,0.0,0.0,20.0,True,False,2010-11-01T23:53:56.287+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kvalavåg skole,975274969,0.0,0.0,11.0,True,False,2012-11-02T13:41:09.577+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kvalsvik skule,974616807,0.0,0.0,15.0,True,False,2010-11-01T23:48:43.14+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kvarv skole,874625442,0.0,0.0,18.0,True,False,2010-11-01T23:41:38.617+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kvenvær oppvekstsenter avd skole,974560402,63.53538,8.39729,50.0,True,False,2026-02-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kveøy skole,975295915,0.0,0.0,19.0,True,False,2010-11-01T23:57:46.37+00:00,False,False,True,True,False,,,,1977-10-31T00:00:00+00:00
+Kylland skule,975271641,0.0,0.0,10.0,True,False,2010-11-01T23:51:10.48+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kyrkjebø skule,974633310,0.0,0.0,8.0,True,False,2010-11-01T23:49:24.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kysnes skule,975281671,60.2019,6.11112,12.0,True,False,2010-11-01T23:54:28.007+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kåfjord skole,975279820,0.0,0.0,20.0,True,False,2017-10-19T10:10:04.247+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Kårhamn skole,975279936,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lampeland skole,975285146,0.0,0.0,6.0,True,False,2019-10-09T07:07:25.457+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Landego skole,974627779,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Landås skole,975273776,0.0,0.0,5.0,True,False,2010-11-01T23:51:50.893+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Langesund ungdomsskole,975289907,59.00209,9.74182,38.0,True,False,2021-09-10T01:16:18.533+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Langfjordbotn oppvekstsenter Avdeling skole,975279847,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lappoluobbal skole,975267865,0.0,0.0,20.0,True,False,2014-06-18T17:51:59.057+00:00,False,False,True,True,False,,,,1976-11-05T00:00:00+00:00
+Lardal ungdomsskole,975271374,59.40191,9.96349,7.0,True,False,2018-02-14T10:58:29.503+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Larvik kommune Verdensmesteren mottaksskole,986537031,59.04961,10.03878,38.0,True,False,2021-08-04T01:16:38.363+00:00,False,False,True,True,False,,,,2003-08-01T00:00:00+00:00
+Lauvøylandet skole,975299848,0.0,0.0,18.0,True,False,2010-11-01T23:58:10.89+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
+Leine skule,974616823,0.0,0.0,15.0,True,False,2010-11-01T23:48:43.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leines skole,975286657,0.0,0.0,18.0,True,False,2010-11-01T23:56:03.84+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leira skole,875282212,0.0,0.0,15.0,True,False,2020-08-04T07:26:42.01+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leira skole,875286692,0.0,0.0,18.0,True,False,2010-11-01T23:42:06.43+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leira skule,975273709,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leirskulen,980455246,0.0,0.0,11.0,True,False,2010-11-02T00:01:42.813+00:00,False,False,True,True,False,,,,1999-01-01T00:00:00+00:00
+Leirvik skule,975272028,0.0,0.0,14.0,True,False,2013-01-01T00:00:00.007+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Leksdal skole,975279308,63.84564,11.647,50.0,True,False,2025-10-22T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lepsøy barneskule,875284142,62.60756,6.20005,15.0,True,False,2024-11-01T01:15:17.543+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lerresfjord skole,975279723,0.0,0.0,20.0,True,False,2010-11-01T23:53:48.383+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lesjaskog skule,975274675,62.23122,8.38074,34.0,True,False,2026-10-22T02:00:00+00:00,False,False,True,True,False,,45.0,,1969-02-01T00:00:00+00:00
+Lesund skole,975283801,0.0,0.0,15.0,True,False,2010-11-01T23:55:08.843+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Levanger skole,975279472,63.74436,11.29367,17.0,True,False,2010-11-01T23:53:42.953+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Levangsheia oppvekstsenter avd skole,975278409,58.84979,9.40196,40.0,True,False,2025-09-19T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lia skule,975274594,0.0,0.0,5.0,True,False,2010-11-01T23:52:06.333+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Liabygda skule,974617986,0.0,0.0,15.0,True,False,2019-10-09T07:08:03.137+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Liadal skule,875277642,0.0,0.0,15.0,True,False,2010-11-01T23:41:53.873+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lid skule,975277119,0.0,0.0,15.0,True,False,2013-01-22T09:25:10.897+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lid skule,975281183,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Liene skule,975274403,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lillesand kommune - Brentemoen skole,975283240,58.25108,8.3775,42.0,True,False,2026-10-08T02:00:00+00:00,False,False,True,True,False,,143.0,,1969-02-01T00:00:00+00:00
+Lillesand kommune Fellestjenester - grunnskole,992560134,58.24981,8.37863,42.0,True,False,2023-09-01T01:15:17.13+00:00,False,False,True,True,False,,,,2008-01-01T00:00:00+00:00
+Lisleherad skole,975289230,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Lismarka skole,975270734,61.07189,10.62836,34.0,True,False,2026-08-19T02:00:00+00:00,False,False,True,True,False,,48.0,,1969-02-01T00:00:00+00:00
+Litlabø skule,974563509,59.78921,5.42254,46.0,True,False,2024-08-28T01:15:15.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ljørdalen oppvekstsenter,975273350,61.38421,12.68391,4.0,True,False,2011-06-03T17:18:10.53+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lunby skole,975273946,0.0,0.0,5.0,True,False,2011-06-03T17:18:18.833+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lund skole,975268977,0.0,0.0,17.0,True,False,2013-01-22T09:23:25.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lund skole,975274179,0.0,0.0,5.0,True,False,2010-11-01T23:51:59.417+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lunde skole,975271838,0.0,0.0,10.0,True,False,2010-11-01T23:51:13.64+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lunde skule,975281426,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lundersæter skole,974576066,0.0,0.0,4.0,True,False,2011-06-03T17:14:07.473+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lyngdal skole,975285154,0.0,0.0,6.0,True,False,2010-11-01T23:55:37.677+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lyngdal ungdomsskole,912267377,58.13596,7.06688,10.0,True,False,2013-09-11T09:16:51.863+00:00,False,False,True,True,False,,,,2013-08-01T00:00:00+00:00
+Lyngstad og Vevang skole,975283534,62.9603,7.35562,15.0,True,False,2025-10-09T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lyngstad skole,975269272,63.89715,11.18745,50.0,True,False,2022-08-02T01:15:17.813+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lysaker skole,875279432,0.0,0.0,17.0,True,False,2010-11-01T23:41:55.777+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lystad skule,975277658,0.0,0.0,15.0,True,False,2010-11-01T23:53:07.29+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lårdal skule,974633329,0.0,0.0,8.0,True,False,2016-03-14T13:25:37+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lærlinger Barn og Ungdom,998601460,0.0,0.0,9.0,True,False,2020-11-09T07:20:41.543+00:00,False,False,True,True,False,,,,2012-08-01T00:00:00+00:00
+Lærlinger grunnskole,983854435,60.36982,6.14335,12.0,True,False,2010-11-02T00:03:16.197+00:00,False,False,True,True,False,,,,2001-11-01T00:00:00+00:00
+Lærlinger i Herøy kommune,983920845,0.0,0.0,15.0,True,False,2013-11-25T09:27:25.22+00:00,False,False,True,True,False,,,,2001-11-01T00:00:00+00:00
+Løddesøl skole,875280872,0.0,0.0,9.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Løding skole,974627744,0.0,0.0,18.0,True,False,2019-08-12T10:19:17.277+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lødingen barneskole,974582058,68.40897,15.97535,18.0,True,False,2020-03-16T07:09:15.367+00:00,False,False,True,True,False,,,,1978-11-13T00:00:00+00:00
+Løken skole,975273989,0.0,0.0,5.0,True,False,2011-06-03T17:18:19.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Løken ungdomsskole,975280594,59.57963,11.17091,1.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lønset skole,975282635,0.0,0.0,16.0,True,False,2019-09-17T07:10:02.983+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Lørenskog kommune Voksenopplæringen,976637690,59.9236,10.93744,32.0,True,False,2026-01-13T01:00:00+00:00,False,False,True,True,False,,,,1996-01-01T00:00:00+00:00
+Malangseidet skole,974058766,69.38870640000002,18.983801099999937,19.0,True,False,2020-06-29T07:06:06.063+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Malme skule,975283410,0.0,0.0,15.0,True,False,2020-01-01T07:13:10.41+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Marikollen skole,974738678,60.48587,5.26171,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1980-11-13T00:00:00+00:00
+Markabygda skole,975279375,0.0,0.0,17.0,True,False,2010-11-01T23:53:41.473+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Marker ungdomsskole,974602091,0.0,0.0,1.0,True,False,2010-11-01T23:48:09.13+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Marlo skule,975274640,0.0,0.0,5.0,True,False,2018-08-15T10:48:44.427+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Marum-Ullern skule,974548364,0.0,0.0,8.0,True,False,2010-11-01T23:45:13.62+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Matrand oppvekstsenter Avdeling skole,875314742,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Matre skule,975281523,0.0,0.0,12.0,True,False,2013-01-22T09:26:15.727+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mauranger skule,975281493,60.11687,6.26729,46.0,True,False,2022-10-20T01:15:18.49+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mauset skole,975270661,0.0,0.0,4.0,True,False,2011-06-03T17:17:25.863+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Medby skole,975288331,0.0,0.0,18.0,True,False,2010-11-01T23:56:40.24+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Meek skole,875289772,0.0,0.0,15.0,True,False,2019-11-04T07:09:24.963+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Melby barneskole,974555816,0.0,0.0,2.0,True,False,2010-11-01T23:45:26.43+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Meldal Ungdomsskole/løkken barneskole,975289397,63.10676,9.70144,16.0,True,False,2013-03-08T14:49:01.31+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Melkevarden skole,874622192,70.07554,29.79244,20.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Melvold ungdomsskole,875267612,0.0,0.0,2.0,True,False,2016-04-06T09:48:14.68+00:00,False,False,True,True,False,,,,1976-10-28T00:00:00+00:00
+Melåsberget skole,875273272,0.0,0.0,4.0,True,False,2010-11-01T23:41:48.133+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Melåsberget skole,990191484,0.0,0.0,4.0,True,False,2018-10-19T10:54:12+00:00,False,False,True,True,False,,,,2006-08-01T00:00:00+00:00
+Messenlia skole,975270750,60.93204,10.70553,34.0,True,False,2022-09-25T01:16:25.17+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mesterfjellet ungdomsskole,974584719,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Midtre Hegge skule,975273644,0.0,0.0,5.0,True,False,2011-06-03T17:18:14.59+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Midtredalen skule,975295893,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1977-10-25T00:00:00+00:00
+Midøy skule,975284344,0.0,0.0,15.0,True,False,2010-11-01T23:55:19.2+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Miland skole,974548356,59.92461,8.75306,38.0,True,False,2021-10-05T01:16:32.693+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mindland skole,975286630,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mindreårige Asylsøkere,994905309,0.0,0.0,20.0,True,False,2010-11-02T00:09:34.957+00:00,False,False,True,True,False,,,,2009-08-01T00:00:00+00:00
+Misje skule,975287726,0.0,0.0,12.0,True,False,2018-10-02T10:25:57.983+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mittet skole,874747912,0.0,0.0,15.0,True,False,2010-11-01T23:41:41.657+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mjøsdalen Barnetun Avdeling skule,975286266,0.0,0.0,12.0,True,False,2010-11-01T23:55:56.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Moen skole,975273903,60.41833,10.56592,34.0,True,False,2025-09-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Moen skole,975268926,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Moldjord skole,974595435,0.0,0.0,18.0,True,False,2020-10-02T07:19:03.817+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Molvær skule,975296490,62.43861,6.18618,15.0,True,False,2013-03-08T14:48:56.333+00:00,False,False,True,True,False,,,,1978-10-02T00:00:00+00:00
+Morgedal skule,975278654,0.0,0.0,8.0,True,False,2010-11-01T23:53:26.533+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Morsmållærere i Bærum,973599682,59.89035,10.52511,2.0,True,False,2010-11-01T23:43:35.367+00:00,False,False,True,True,False,,,,2001-08-21T00:00:00+00:00
+Morsmålslærere,973608916,0.0,0.0,2.0,True,False,2010-11-01T23:43:37.487+00:00,False,False,True,True,False,,,,2000-09-04T00:00:00+00:00
+Mosvik skole,975279219,63.81896,11.00676,50.0,True,False,2026-12-01T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mottaksklassen Ved Voksenopplæringa,991846123,58.02879,7.47711,10.0,True,False,2012-04-13T15:14:39.357+00:00,False,False,True,True,False,,,,2007-08-01T00:00:00+00:00
+Mule oppvekstsenter Avd. skole,975279421,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Mundheim skule,973953931,0.0,0.0,12.0,True,False,2010-11-01T23:44:14.563+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Musken skole,975287998,0.0,0.0,18.0,True,False,2010-11-01T23:56:33.693+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Myken skole,975287211,0.0,0.0,18.0,True,False,2016-04-19T09:46:57.497+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Myking skule,975285979,60.70108,5.32541,46.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Myre barneskole,975288153,0.0,0.0,18.0,True,False,2012-11-02T13:44:08.737+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Myrkdalen skule,975281892,0.0,0.0,12.0,True,False,2010-11-01T23:54:32.467+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Myrvåg skule,874616842,0.0,0.0,15.0,True,False,2010-11-01T23:41:36.457+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Måseide skule,975277143,62.42308,6.26908,15.0,True,False,2022-10-19T01:15:14.02+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Måsøy skole,975280039,0.0,0.0,20.0,True,False,2016-10-06T09:50:38.477+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Møkster skule,975287912,0.0,0.0,46.0,True,False,2021-03-19T01:16:26.613+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Møllergata skole,974590042,59.91819,10.75041,3.0,True,False,2026-09-05T02:00:00+00:00,False,False,True,True,False,,194.0,,1969-02-01T00:00:00+00:00
+Mørsvik skole,975288366,67.69023,15.84378,18.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Møstrond skule,975278778,0.0,0.0,8.0,True,False,2010-11-01T23:53:28.46+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Namnå skole,875273132,0.0,0.0,4.0,True,False,2010-11-01T23:41:48.03+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nanset skole,874584622,59.06417,10.03847,7.0,True,False,2018-01-08T11:12:16.5+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Napp skole,975288617,0.0,0.0,18.0,True,False,2017-09-20T10:05:42.727+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nedenes skole,975298639,58.40711,8.69481,9.0,True,False,2011-06-03T17:22:11.41+00:00,False,False,True,True,False,,,,1981-10-21T00:00:00+00:00
+Nedre Bardu skole,974550091,69.00798,18.5157,54.0,True,False,2022-10-09T01:15:14.33+00:00,False,False,True,True,False,,,,1984-08-01T00:00:00+00:00
+Nelaug skule,975283305,0.0,0.0,9.0,True,False,2010-11-01T23:54:59.377+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nerskogen skole,975282708,0.0,0.0,16.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nervei skole,980623157,0.0,0.0,20.0,True,False,2010-11-02T00:01:47.617+00:00,False,False,True,True,False,,,,1999-03-01T00:00:00+00:00
+Nes skule,975315339,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1989-08-01T00:00:00+00:00
+Nesbyen ungdomsskole,974606542,60.56559,9.10155,33.0,True,False,2025-10-27T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nesnaøyene oppvekstsenter avd Handnesøya skole,975286894,0.0,0.0,18.0,True,False,2010-11-01T23:56:07.053+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nesnaøyene oppvekstsenter avd Hugløy skole,975286908,0.0,0.0,18.0,True,False,2010-11-01T23:56:07.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nesse oppvekstsenter,975276090,61.13614,6.27119,14.0,True,False,2016-03-14T13:25:37.11+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nesseby skole,975280284,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nesset ungdomsskole,975290174,0.0,0.0,15.0,True,False,2010-11-01T23:57:14.8+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Nesset ungdomsskole,975292894,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Neverdal skole,875287362,66.83719,13.7722,18.0,True,False,2019-10-21T07:20:19.91+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Neverfjord oppvekstsenter Avdeling skole,974065851,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Nodeland barneskole,975271536,0.0,0.0,10.0,True,False,2010-11-01T23:51:07.803+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nord-Gratangen skole,975285677,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nord-Herøy skole,974550504,0.0,0.0,18.0,True,False,2010-11-01T23:45:17.367+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nord-Odal ungdomsskole,975289176,60.42275,11.64427,34.0,True,False,2024-10-29T01:15:09.253+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Nordagutu skole og Aktivitetssenter,975278557,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordal skole,974546051,59.82875,10.25722,33.0,True,False,,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordberg skule,975274659,0.0,0.0,5.0,True,False,2018-08-15T10:48:45.587+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordbygda skole,975278239,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordbygda skule,975282090,0.0,0.0,12.0,True,False,2012-11-02T13:42:49.593+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordhagen skole,975273237,0.0,0.0,4.0,True,False,2018-10-19T10:16:21.583+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordheim skole,975270777,0.0,0.0,4.0,True,False,2011-06-03T17:17:27.21+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordlandet skole,975283771,0.0,0.0,15.0,True,False,2010-11-01T23:55:08.397+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordlandet skole,997183770,63.3881,8.69819,15.0,True,False,2022-08-02T01:15:33.45+00:00,False,False,True,True,False,,,,2011-08-01T00:00:00+00:00
+Nordmela skole,875288342,0.0,0.0,18.0,True,False,2010-11-01T23:42:07.977+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordre Land kommune Dokka barneskole,974546345,60.83821,10.07392,34.0,True,False,2022-09-13T01:15:39.373+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordre Oppdalen skole,975273997,0.0,0.0,5.0,True,False,2011-06-03T17:18:19.663+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordre Vartdal skule,975277623,0.0,0.0,15.0,True,False,2010-11-01T23:53:06.82+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordskott skole,975288455,0.0,0.0,18.0,True,False,2010-11-01T23:56:42.003+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordsmøla barneskole,874581232,63.45912,8.06483,15.0,True,False,2017-10-24T10:53:46.53+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Nordvik skole,974738201,60.22974,5.36903,12.0,True,False,2017-09-11T10:54:41.563+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nordvågen skole,975280055,70.98488,26.03143,20.0,True,False,2010-11-01T23:53:54.433+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nore skole,975283984,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Noresund skole,974608235,0.0,0.0,30.0,True,False,2022-08-04T01:15:19.5+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Norheimsund ungdomsskule,973953893,60.37073,6.14404,12.0,True,False,2010-11-01T23:44:13.947+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nuvsvåg skole,975279871,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nybergsund skole,975273377,61.26243,12.32423,4.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nygård skole,975287254,0.0,0.0,18.0,True,False,2010-11-01T23:56:14.97+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nyland skole Ordinær Undervisning,987778628,69.96845,23.28078,20.0,True,False,2010-11-02T00:05:54.597+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Nærøy ungdomsskole,975289826,0.0,0.0,17.0,True,False,2020-10-26T07:18:37.22+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Nøkkeland skole,997269772,59.46861,10.69369,1.0,True,False,2011-09-14T19:16:22.197+00:00,False,False,True,True,False,,,,2011-08-01T00:00:00+00:00
+Nørvasund skole Avd. Gåseid,974573458,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Nørvasund skole Avd. Hatlane,974573563,62.46194,6.26629,15.0,True,False,2013-11-04T09:19:07.257+00:00,False,False,True,True,False,,,,1975-09-01T00:00:00+00:00
+Nøsted skole,975318591,59.72712,10.24951,6.0,True,False,2011-06-03T17:22:33.687+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Nøsted skole,921092296,0.0,0.0,6.0,True,False,2020-10-09T07:24:07.973+00:00,False,False,True,True,False,,,,2017-01-01T00:00:00+00:00
+Odda skule,975274616,61.72604,8.28801,5.0,True,False,2011-06-03T17:18:27.5+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Okkenhaug oppvekstsenter Avdeling skole,975279383,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oklungen skole,975277933,0.0,0.0,8.0,True,False,2011-06-03T17:19:10.273+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oksfjord oppvekstsenter,975268608,69.90697,21.32696,54.0,True,False,2022-10-26T01:15:29.527+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oksvik skole,975285235,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oksvoll skole,975282546,0.0,0.0,16.0,True,False,2010-11-01T23:54:44.727+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oldedalen skule,975277070,0.0,0.0,14.0,True,False,2012-11-02T13:41:41.077+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Olderbakken skole,974566400,0.0,0.0,19.0,True,False,2011-06-03T17:13:27.373+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oldervik skole,974566419,0.0,0.0,19.0,True,False,2010-11-01T23:46:01.463+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Oma skule,873953942,0.0,0.0,12.0,True,False,2010-11-01T23:41:16.81+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Opaker skole,975272400,60.17942,11.51303,2.0,True,False,2010-11-01T23:51:23.683+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Opdalen skole,975278255,59.31472,9.65639,8.0,True,False,2012-11-02T13:41:55.18+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Opdøl skole,875288652,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oplø oppvekstsenter Skolen og Barnehagen,975269035,0.0,0.0,17.0,True,False,2020-01-01T07:08:07.853+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oppheim skule,975267709,60.79199,6.56786,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1976-10-29T00:00:00+00:00
+Opphus skole,974603640,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Oppvekst Ljøsne,975276228,0.0,0.0,14.0,True,False,2017-09-11T10:43:49.157+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ore barneskole,975271390,0.0,0.0,10.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ortnevik skule,975272052,0.0,0.0,14.0,True,False,2010-11-01T23:51:16.957+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Osen oppvekstsenter,975273415,61.30252,11.76366,34.0,True,False,2024-11-06T01:15:17.43+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Parken ungdomsskole,975286398,0.0,0.0,18.0,True,False,2017-09-11T10:38:38.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Pedagogisk Senter,988374040,0.0,0.0,2.0,True,False,2010-11-02T00:06:39.85+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Plassen skole,975273539,0.0,0.0,4.0,True,False,2018-10-17T10:56:07.907+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Pollen skule,975287793,60.24504,5.06287,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Prestebakke skole,974591448,58.99106,11.53951,31.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Raknes skule,975284336,0.0,0.0,15.0,True,False,2021-10-01T01:16:13.507+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ramstaddal skule,974618559,0.0,0.0,15.0,True,False,2011-06-03T17:15:54.62+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ramsøy skole,875287532,0.0,0.0,12.0,True,False,2010-11-01T23:42:07.127+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rand skule,875277022,61.86715,6.32552,46.0,True,False,2023-10-12T01:15:19.58+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Randøy skule,975275477,0.0,0.0,11.0,True,False,2010-11-01T23:52:25.78+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Raufoss ungdomsskole,975290573,0.0,0.0,5.0,True,False,2019-08-02T10:20:33.74+00:00,False,False,True,True,False,,,,1971-01-01T00:00:00+00:00
+Raundalen skule,975281965,0.0,0.0,12.0,True,False,2010-11-01T23:54:34.293+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Redalen skole,975274810,60.88785,10.65651,34.0,True,False,2024-10-09T01:15:20.787+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Reed skule,975276953,0.0,0.0,14.0,True,False,2010-11-01T23:52:54.207+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Refset skole,975273121,60.45791,12.05552,4.0,True,False,2010-11-01T23:51:38.423+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Reine skole,974583178,0.0,0.0,18.0,True,False,2010-11-01T23:46:51.113+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Reinli skule,974596520,0.0,0.0,5.0,True,False,2013-01-22T09:21:00.153+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Reinsvoll ungdomsskole,975290581,0.0,0.0,5.0,True,False,2019-08-02T10:20:34.703+00:00,False,False,True,True,False,,,,1971-01-01T00:00:00+00:00
+Reipå skole,975287378,66.91155,13.63042,18.0,True,False,2025-09-24T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Reksteren skule,975281434,0.0,0.0,12.0,True,False,2012-11-02T13:42:40.08+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Remøy skule,974616866,0.0,0.0,15.0,True,False,2010-11-01T23:48:44.12+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rena skole,975273393,61.14209,11.36506,34.0,True,False,2023-08-02T01:15:26.92+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Resahaugen skole,991602038,59.02729,6.03852,11.0,True,False,2022-01-26T01:15:13.24+00:00,False,False,True,True,False,,,,2007-01-01T00:00:00+00:00
+Ringmoen skole,975284565,0.0,0.0,6.0,True,False,2011-06-03T17:20:43.91+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Riple skule,874738212,60.31113,5.43622,12.0,True,False,2016-10-12T10:30:27.4+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rognaldsvåg skule,975271919,0.0,0.0,14.0,True,False,2010-11-01T23:51:15.31+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rognsund skole,875279742,0.0,0.0,20.0,True,False,2010-11-01T23:41:56.17+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rolfsnes skule,975292835,0.0,0.0,12.0,True,False,2010-11-01T23:57:32.813+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Rollag skule,975283968,0.0,0.0,6.0,True,False,2010-11-01T23:55:11.52+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Romedal ungdomsskole,975270904,60.73225,11.29276,34.0,True,False,2024-08-25T01:15:15.43+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Romset skole,975288137,0.0,0.0,18.0,True,False,2010-11-01T23:56:36.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rongen skule,975281922,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rosseland skole,975290689,58.13409,7.85799,42.0,True,False,2026-09-22T02:00:00+00:00,False,False,True,True,False,,91.0,,1971-12-30T00:00:00+00:00
+Rostad Ungdomsheims skole,975319369,0.0,0.0,17.0,True,False,2010-11-01T23:58:34.917+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Rovde skule,975277305,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rukkedalen skole,975284751,0.0,0.0,6.0,True,False,2010-11-01T23:55:28.653+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Russenes oppvekstsenter Russenes skole,875280112,0.0,0.0,20.0,True,False,2010-11-01T23:41:56.73+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ruste skule,975274411,0.0,0.0,5.0,True,False,2011-06-03T17:18:24.693+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rygg skule,975281108,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rygg skule,975276961,61.77209,6.12515,14.0,True,False,2010-11-01T23:52:54.397+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rygge ungdomsskole,918796169,59.41955,10.6936,30.0,True,False,2021-05-05T01:16:14.007+00:00,False,False,True,True,False,,,,2016-08-01T00:00:00+00:00
+Rykkin skole,990430209,59.93019,10.47332,2.0,True,False,2010-11-02T00:07:56.95+00:00,False,False,True,True,False,,,,2006-08-01T00:00:00+00:00
+Rødbøl skole,974584638,0.0,0.0,7.0,True,False,2018-01-08T11:12:15.523+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Rødven skole,974747898,0.0,0.0,15.0,True,False,2010-11-01T23:49:56.77+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Røn skule,975273687,0.0,0.0,5.0,True,False,2016-09-22T09:55:02.343+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Røros skole,989750828,62.57777,11.36994,50.0,True,False,2021-07-04T01:15:57.397+00:00,False,False,True,True,False,,,,2006-01-01T00:00:00+00:00
+Røyken ungdomsskole,973746952,59.73829,10.40157,32.0,True,False,2025-09-23T02:00:00+00:00,False,False,True,True,False,,,,1983-01-01T00:00:00+00:00
+Saga skole,993752002,69.96454,23.43058,20.0,True,False,2010-11-02T00:09:17.33+00:00,False,False,True,True,False,,,,2009-01-01T00:00:00+00:00
+Sagbakken skole,985002614,0.0,0.0,15.0,True,False,2010-11-02T00:03:59.267+00:00,False,True,True,True,False,,,,2002-01-01T00:00:00+00:00
+Sagstedbrua skole,973742434,0.0,0.0,6.0,True,False,2020-10-09T07:24:05.043+00:00,False,False,True,True,False,,,,1993-08-01T00:00:00+00:00
+Saksheim skole,975274861,61.11337,10.31008,5.0,True,False,2016-08-05T11:35:23.94+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Salsnes skole,975269116,0.0,0.0,17.0,True,False,2020-01-01T07:08:11.17+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Saltvern barneskole,974627833,0.0,0.0,18.0,True,False,2010-11-01T23:49:18.687+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Samdal skole,974738198,60.31981,5.51258,12.0,True,False,2011-06-03T17:16:39.123+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Samkom skole,975271528,58.31508,8.00455,42.0,True,False,2022-11-15T01:21:11.48+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandbakken skole,975280527,0.0,0.0,1.0,True,False,2010-11-01T23:54:03.927+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sande ungdomsskole,975268780,59.5859,10.21371,38.0,True,False,2023-08-02T01:15:38.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sander skole,975273008,0.0,0.0,4.0,True,False,2019-09-25T07:09:32.87+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandland skole,975279901,0.0,0.0,54.0,True,False,2023-09-26T01:15:53.33+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandnes skole,975296350,0.0,0.0,20.0,True,False,2019-09-04T07:06:13.603+00:00,False,False,True,True,False,,,,1978-03-28T00:00:00+00:00
+Sando skule,975284824,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandstrand oppvekstsenter,974592878,68.68156,16.79753,54.0,True,False,2023-09-27T01:15:18.26+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandsøy barne- og ungdomsskule,975277380,0.0,0.0,15.0,True,False,2020-10-01T07:20:20.233+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandum skole,976825896,0.0,0.0,9.0,True,False,2013-08-15T09:26:31.607+00:00,False,False,True,True,False,,,,1994-08-01T00:00:00+00:00
+Sandve skole,975274993,0.0,0.0,11.0,True,False,2012-11-02T13:41:10.167+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sandøya skole,975277941,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sanne skole,975273830,60.36706,10.53336,34.0,True,False,2026-09-18T02:00:00+00:00,False,False,True,True,False,,56.0,,1969-02-01T00:00:00+00:00
+Sannidal ungdomsskole,975299422,58.89405,9.28434,40.0,True,False,2025-09-19T02:00:00+00:00,False,False,True,True,False,,,,1983-01-01T00:00:00+00:00
+Sappen skole,974574128,0.0,0.0,19.0,True,False,2010-11-01T23:46:30.697+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sauherad ungdomsskole og Gvarv skole,975278549,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Saupstad skole,975295931,63.36304,10.35167,16.0,True,False,2018-10-18T10:27:05.02+00:00,False,False,True,True,False,,,,1977-10-31T00:00:00+00:00
+Seierstad skole,975274071,0.0,0.0,5.0,True,False,2010-11-01T23:51:57.533+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Seiersten ungdomsskole,975272915,59.66853,10.63815,32.0,True,False,2026-09-15T02:00:00+00:00,False,False,True,True,False,,272.0,,1969-02-01T00:00:00+00:00
+Seines barneskole,975288544,0.0,0.0,18.0,True,False,2011-06-03T17:21:30.27+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sekse skule,975281795,60.25337,6.61594,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sel skule,975274497,61.85077,9.41411,5.0,True,False,2019-10-22T07:10:11.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Selfors ungdomsskole,975292916,0.0,0.0,18.0,True,False,2019-10-14T07:06:28.94+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Seljerind skule,975286207,0.0,0.0,12.0,True,False,2010-11-01T23:55:55.963+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Selsøyvik skole,975287262,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Selvær oppvekstsenter Avdeling skole,875287192,0.0,0.0,18.0,True,False,2026-09-03T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Seløy skole,975286568,0.0,0.0,18.0,True,False,2011-06-03T17:21:06.267+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sem skole,875268902,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sentrum skole,975279677,70.07545,29.75628,20.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sentrum skole,981668545,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1999-08-01T00:00:00+00:00
+Seter skole,974578093,64.39833,10.48733,50.0,True,False,2025-09-10T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Silsand ungdomsskole,975299384,69.24654,17.94489,19.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1983-01-01T00:00:00+00:00
+Sjoa skole,975274489,61.68025,9.54274,5.0,True,False,2010-11-01T23:52:04.183+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sjursnes skole,874566462,69.53329,19.63967,55.0,True,False,2024-07-03T01:15:08.407+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sjårdalen skule,875274562,0.0,0.0,5.0,True,False,2015-04-13T09:45:09.85+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skaland barne- og ungdomsskole,975285448,0.0,0.0,19.0,True,False,2010-11-01T23:55:41.773+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skansen skole,975274772,60.75744,10.57898,5.0,True,False,2011-06-03T17:18:29.757+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skar skole,975283763,0.0,0.0,15.0,True,False,2010-11-01T23:55:08.207+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarbo skole,975278352,0.0,0.0,8.0,True,False,2010-11-01T23:53:21.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarbø skule,975289427,0.0,0.0,15.0,True,False,2018-08-03T10:49:03+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Skarbøvik barneskole,975277178,0.0,0.0,15.0,True,False,2011-06-03T17:19:01.323+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarmyra skole,875280422,59.43044,10.66577,1.0,True,False,2010-11-01T23:41:57.13+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarpengland ungdomsskole,884673852,0.0,0.0,10.0,True,False,2010-11-01T23:42:31.753+00:00,False,False,True,True,False,,,,2002-07-04T00:00:00+00:00
+Skarpsno skole,975270572,60.91099,10.71097,4.0,True,False,2017-09-20T10:52:56.69+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarstein/fiskenes skole,975288293,0.0,0.0,18.0,True,False,2010-11-01T23:56:39.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarsvåg skole,975280071,0.0,0.0,20.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skarveland skule,975281477,59.79966,5.8281,46.0,True,False,2025-10-10T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skattebøl skule,975284840,60.61966,8.5221,33.0,True,False,2026-05-22T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skaugdalen skole,974577488,0.0,0.0,16.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skiljaberget Paviljong,975327051,0.0,0.0,11.0,True,False,2016-11-23T09:57:19.78+00:00,False,False,True,True,False,,,,1994-08-01T00:00:00+00:00
+Skjerping skule,975276198,0.0,0.0,14.0,True,False,2010-11-01T23:52:41.013+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skjervøy skole,975282600,0.0,0.0,16.0,True,False,2010-11-01T23:54:45.993+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skjomen skole,975288528,68.24542,17.41188,18.0,True,False,2026-08-31T02:00:00+00:00,False,False,True,True,False,,25.0,,1969-02-01T00:00:00+00:00
+Skjong barneskule,882605612,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1981-10-13T00:00:00+00:00
+Skodvin skule,975285995,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skogbygda skule,975274543,0.0,0.0,5.0,True,False,2010-11-01T23:52:05.423+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skogfoss skole,975280322,0.0,0.0,20.0,True,False,2019-09-04T07:06:11.787+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skogheim skole,975274780,60.88404,10.48702,5.0,True,False,2011-06-03T17:18:29.943+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skogvik skole,974566494,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skolekontoret,974550296,0.0,0.0,4.0,True,False,2010-11-01T23:45:17.2+00:00,False,False,True,True,False,,,,1972-12-28T00:00:00+00:00
+Skolene Felles,992186054,58.08432,7.30146,10.0,True,False,2020-01-01T07:07:56.943+00:00,False,False,True,True,False,,,,2007-01-01T00:00:00+00:00
+Skoler Felles,990734666,66.0764,13.82294,18.0,True,False,2010-11-02T00:08:04.217+00:00,False,False,True,True,False,,,,2007-01-01T00:00:00+00:00
+Skorgen skule,975290735,0.0,0.0,15.0,True,False,2010-11-01T23:57:27.013+00:00,False,False,True,True,False,,,,1971-12-30T00:00:00+00:00
+Skrautvål skule,975273717,61.02353,9.22044,5.0,True,False,2011-06-03T17:18:15.577+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skrinnhagen skole,975274799,60.9616,10.60604,34.0,True,False,2024-10-09T01:15:24.427+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skurdalen skule,975284921,60.45871,8.37236,6.0,True,False,2010-11-01T23:55:32.603+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skutvik skole,975287963,0.0,0.0,18.0,True,False,2019-07-02T10:34:31.413+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Skåtøy skole,975278336,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Slåstad skole,975273024,0.0,0.0,4.0,True,False,2019-09-25T07:09:33.85+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Smeby skole,875274112,60.67544,10.81355,5.0,True,False,2010-11-01T23:41:49.4+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Smedstua Voksenopplæringssenter,974590204,0.0,0.0,3.0,True,False,2010-11-01T23:47:21.363+00:00,False,True,True,True,False,,,,1992-01-01T00:00:00+00:00
+Smitborg skole,975274160,0.0,0.0,5.0,True,False,2010-11-01T23:51:59.23+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Småslettan skole,980437043,69.24804,17.948,19.0,True,False,2013-12-11T09:27:34.423+00:00,False,False,True,True,False,,,,1999-01-01T00:00:00+00:00
+Snefjord skole,975280020,0.0,0.0,20.0,True,False,2010-11-01T23:53:53.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sneltvedt skole,875278142,0.0,0.0,8.0,True,False,2010-11-01T23:41:54.533+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Snemyr skole,975268578,0.0,0.0,19.0,True,False,2010-11-01T23:50:34.513+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sokndal ungdomsskole,975275957,0.0,0.0,11.0,True,False,2011-01-26T14:21:09.48+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sola skole,975275590,58.89902,5.61422,11.0,True,False,2026-03-12T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solberg skole,975278484,59.09829,9.05635,8.0,True,False,2011-06-03T17:19:17.713+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solem skule,975283399,0.0,0.0,15.0,True,False,2010-11-01T23:55:00.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solhaug skole,873924802,60.36504,5.34795,12.0,True,False,2010-11-01T23:41:16.707+00:00,False,False,True,True,False,,,,1996-06-01T00:00:00+00:00
+Solhaugen skole,876822962,0.0,0.0,5.0,True,False,2011-06-03T17:09:44.007+00:00,False,False,True,True,True,,,,1996-01-01T00:00:00+00:00
+Solheim skole,973578170,0.0,0.0,1.0,True,False,2010-11-01T23:43:31.97+00:00,False,False,True,True,False,,,,1995-05-01T00:00:00+00:00
+Solheim skule,975271943,61.6413,5.3774,46.0,True,False,2021-10-24T01:15:53.3+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solhøy skole,975272168,0.0,0.0,2.0,True,False,2010-11-01T23:51:18.817+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solli skole,875299352,59.42098,10.69499,1.0,True,False,2011-06-03T17:09:36.903+00:00,False,False,True,True,False,,,,1983-08-01T00:00:00+00:00
+Solstad oppvekstsenter Avdeling skole,975285685,0.0,0.0,19.0,True,False,2010-11-01T23:55:45.697+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solvang skole,975273849,0.0,0.0,5.0,True,False,2016-08-26T09:55:48.28+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Solvorn oppvekstsenter skule,875276352,61.30142,7.23764,46.0,True,False,2026-09-05T02:00:00+00:00,False,False,True,True,False,,17.0,,1969-02-01T00:00:00+00:00
+Solør videregående skole avd Klokkergården,990805539,60.54902,12.01876,34.0,True,False,2025-09-17T02:00:00+00:00,False,True,True,True,False,,,,2007-01-01T00:00:00+00:00
+Soma skole,974610760,0.0,0.0,11.0,True,False,2017-09-22T10:44:05.287+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sommarøy skole,974566508,0.0,0.0,19.0,True,False,2011-06-03T17:13:28.79+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sommarøy skole,975267873,0.0,0.0,18.0,True,False,2018-08-03T10:26:30.227+00:00,False,False,True,True,False,,,,1976-11-05T00:00:00+00:00
+Songe skole,975283100,58.68518,9.00843,42.0,True,False,2025-04-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sophie Radichs skole,927353482,59.96582,11.03801,30.0,True,False,2022-02-11T01:15:13.647+00:00,False,False,True,True,False,,,,2021-08-01T00:00:00+00:00
+Spes Ped Teamet,987969172,58.86833,9.41166,8.0,True,False,2019-01-08T10:28:14.623+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Spesial Pedagogiske Tiltak,987491507,59.28088,5.30502,11.0,True,False,2010-11-02T00:05:38.613+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Spildra skole,979646445,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stakkvik skole,974568985,0.0,0.0,19.0,True,False,2012-11-02T13:36:12.013+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stalsberg ungdomsskole,874555762,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Stamnesdalen skole,875279122,0.0,0.0,16.0,True,False,2010-11-01T23:41:55.67+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stange ungdomsskole,975270920,60.71855,11.18862,34.0,True,False,2024-08-25T01:15:10.91+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stangnes barneskole,974626845,68.78708,16.5832,19.0,True,False,2011-06-03T17:16:16.823+00:00,False,False,True,True,False,,,,1986-01-01T00:00:00+00:00
+Stavang skule,975271900,61.53587,5.18505,46.0,True,False,2025-09-16T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stavseng skole,974046490,0.0,0.0,18.0,True,False,2011-06-03T17:12:07.94+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stavsjø skole,975270599,0.0,0.0,4.0,True,False,2011-06-03T17:17:24.517+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stegaberg skule,975295095,0.0,0.0,11.0,True,False,2010-11-01T23:57:43.307+00:00,False,False,True,True,False,,,,1974-12-20T00:00:00+00:00
+Steigen skole,975273512,0.0,0.0,4.0,True,False,2018-10-17T10:56:05.8+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Steinhovden skule,975288900,0.0,0.0,46.0,True,False,2023-09-14T01:15:30.04+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Steinsdalen skule,973953982,60.36621,6.0884,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stemshaug skole,875283782,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stette skule,875277812,62.52388,6.60948,15.0,True,False,2016-08-11T09:43:44.567+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stig skole,974590425,59.95064,10.92058,3.0,True,False,2016-08-31T10:45:56.397+00:00,False,False,True,True,False,,,,1973-12-21T00:00:00+00:00
+Stinta barneskole,975283011,0.0,0.0,9.0,True,False,2010-11-01T23:54:53.62+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stokkastrand skole,975275000,59.25536,5.32404,11.0,True,False,2022-09-08T01:15:36.93+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stokkeland skole,975271552,0.0,0.0,10.0,True,False,2010-11-01T23:51:08.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stokken skole,975283178,58.49343,8.84921,9.0,True,False,2010-11-01T23:54:56.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stokksund skole avd Linesøy,974620871,0.0,0.0,16.0,True,False,2010-11-01T23:48:54.71+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stolmen skule,975287858,0.0,0.0,12.0,True,False,2010-11-01T23:56:31.41+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stongfjorden skule,975276384,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stoppen skole,974546078,0.0,0.0,6.0,True,False,2010-11-10T16:56:06.8+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Storbukt skole,975299953,70.99564,25.98056,20.0,True,False,2010-11-01T23:58:11.4+00:00,False,False,True,True,False,,,,1986-08-01T00:00:00+00:00
+Storesunde skule,975276988,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Storfosna skole,975282392,0.0,0.0,16.0,True,False,2011-06-03T17:20:06.48+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Storjord skole,975288013,0.0,0.0,18.0,True,False,2020-01-01T07:11:16.113+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Storvik oppvekstsenter avd skole,974545381,0.0,0.0,18.0,True,False,2018-12-06T10:49:16.957+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Storvik skole,975298728,0.0,0.0,19.0,True,False,2010-11-01T23:58:00.037+00:00,False,False,True,True,False,,,,1981-11-10T00:00:00+00:00
+Storvoll skole,975287114,0.0,0.0,18.0,True,False,2010-11-01T23:56:12+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Storås skole,975299090,63.09226,9.59999,16.0,True,False,2013-03-08T14:49:01.33+00:00,False,False,True,True,False,,,,1981-01-01T00:00:00+00:00
+Stranda skole,974037297,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stranda skule,975275221,0.0,0.0,11.0,True,False,2010-11-01T23:52:21.907+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stranden skole,975284530,0.0,0.0,6.0,True,False,2016-03-14T13:25:37+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Strandvik skule,975282058,0.0,0.0,12.0,True,False,2016-09-22T09:50:56.377+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Straumsnes barneskole,975288560,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Straumsnes oppvekstsenter,975278670,59.31919,8.46834,38.0,True,False,2021-05-30T01:16:11.973+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Straumsvik skole,975283798,63.2508,8.32626,15.0,True,False,2019-08-02T12:54:30.537+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Strengelvåg barneskole,875288172,0.0,0.0,18.0,True,False,2019-10-21T07:21:32.483+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Stridsklev ungdomsskole,975295702,59.11127,9.66807,40.0,True,False,2024-01-09T01:15:15.423+00:00,False,False,True,True,False,,,,1977-10-14T00:00:00+00:00
+Strømdal skole,975278085,0.0,0.0,8.0,True,False,2010-11-01T23:53:15.72+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Strømmen skole,975272192,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Strømsø skole,875284452,59.73482,10.20952,6.0,True,False,2011-06-03T17:09:26.123+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Støtt skole,975287319,0.0,0.0,18.0,True,False,2010-11-01T23:56:16.577+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Støttepedagoger,974567741,60.7948,10.69195,5.0,True,False,2010-11-01T23:46:06+00:00,False,False,True,True,False,,,,2004-07-01T00:00:00+00:00
+Støttepedagoger/ekstrapersonell,987540796,0.0,0.0,2.0,True,False,2013-07-10T09:30:58.917+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Sund skole,975274985,0.0,0.0,11.0,True,False,2012-11-02T13:41:09.967+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sund skule,975287785,60.21303,5.15603,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sundøy skole,975286703,0.0,0.0,18.0,True,False,2010-11-01T23:56:04.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Svanvik skole,975298698,0.0,0.0,8.0,True,False,2010-11-01T23:57:59.81+00:00,False,False,True,True,False,,,,1981-10-27T00:00:00+00:00
+Svanøy skule,975271862,0.0,0.0,14.0,True,False,2010-11-01T23:51:14.3+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Svatsum skole,975274241,61.31611,9.88157,5.0,True,False,2011-06-03T17:18:23.03+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Svelgen Oppvekst,996227421,0.0,0.0,14.0,True,False,2013-01-22T09:37:44.677+00:00,False,False,True,True,False,,,,2010-08-01T00:00:00+00:00
+Svenseid skole,974608626,0.0,0.0,8.0,True,False,2010-11-01T23:48:24.32+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Svullrya skole,975273113,0.0,0.0,4.0,True,False,2016-07-29T09:55:03.04+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sykehusskolen Levanger,912117901,63.72404,11.30809,50.0,True,False,2026-03-21T01:00:00+00:00,False,False,True,True,False,,,,2013-06-01T00:00:00+00:00
+Syltøy skule,975287742,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Såner ungdomsskole,975270009,59.52608,10.75238,2.0,True,False,2010-11-01T23:50:48.03+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sæbø skule,974577283,60.41975,7.13285,12.0,True,False,2010-11-01T23:46:41.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sømådal oppvekstsenter,975273601,0.0,0.0,4.0,True,False,2016-09-07T10:19:46.03+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Søndre Oppdalen skole,975273938,0.0,0.0,5.0,True,False,2011-06-03T17:18:18.683+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sønsterud skole,975273199,60.66266,12.06963,34.0,True,False,,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sør-Fron ungdomsskule,975274446,61.56904,9.8465,34.0,True,False,2026-09-28T02:00:00+00:00,False,False,True,True,False,,123.0,,1969-02-01T00:00:00+00:00
+Sør-Odal ungdomsskole,975289648,0.0,0.0,4.0,True,False,2019-09-25T07:09:34.68+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Sør-Tverrfjord skole,975279898,0.0,0.0,20.0,True,False,2010-11-01T23:53:51.223+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sørdalen skole,974620839,0.0,0.0,16.0,True,False,2012-11-02T13:38:28.94+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Søre Trysil skole,975299805,0.0,0.0,4.0,True,False,2011-06-03T17:22:16.753+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
+Sørhåland skole,875275062,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sørlandet skole,975286649,0.0,0.0,18.0,True,False,2012-11-02T13:43:48.153+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Sørnesøy skole,985478015,0.0,0.0,18.0,True,False,2010-11-02T00:04:10.01+00:00,False,False,True,True,False,,,,1976-08-01T00:00:00+00:00
+Tafjord skule,875277782,0.0,0.0,15.0,True,False,2011-06-03T17:09:07.463+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Talgje skule,975275329,0.0,0.0,11.0,True,False,2010-11-01T23:52:23.297+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tandstad skule,974618567,62.3303,6.58518,15.0,True,False,2018-10-04T10:50:31.307+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tanum ungdomsskole,974584727,59.02654,9.97653,7.0,True,False,2010-11-01T23:46:57.013+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Telavåg skule,975287777,0.0,0.0,12.0,True,False,2020-01-01T07:12:07.403+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tellnes skule,975287696,60.29796,5.08342,12.0,True,False,2018-10-02T10:25:55.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tennfjord barneskule,975284107,62.53616,6.58694,15.0,True,False,2025-09-24T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tessand skule,975274551,0.0,0.0,5.0,True,False,2012-11-02T13:41:02.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tiltak Til Elever Med Adferdsvansker,994269968,0.0,0.0,2.0,True,False,2020-01-01T07:09:49.517+00:00,False,False,True,True,False,,,,2009-08-01T00:00:00+00:00
+Titran skole,975282341,0.0,0.0,16.0,True,False,2010-11-01T23:54:41.63+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tjodalyng ungdomsskole,974584735,0.0,0.0,7.0,True,False,2018-01-08T11:12:12.597+00:00,False,False,True,True,False,,,,1976-10-26T00:00:00+00:00
+Todalen og Stangvik oppvekstsenter,975283844,0.0,0.0,15.0,True,False,2021-08-12T01:16:45.077+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tofte skule,975288943,0.0,0.0,12.0,True,False,2011-06-03T17:21:34.243+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Tofterøy skule,975287807,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tokke skule Åmdals Verk,974633353,59.37721,8.03642,40.0,True,False,2024-01-25T01:15:23.687+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tollefsbøl oppvekstsenter Avdeling skole,975273075,0.0,0.0,4.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torget skole,974621800,0.0,0.0,18.0,True,False,2011-06-03T17:16:07.117+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torjulvågen skole,975283666,0.0,0.0,15.0,True,False,2010-11-01T23:55:05.53+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torkelsmyra skole,981489926,0.0,0.0,10.0,True,False,2020-02-05T07:05:55.33+00:00,False,False,True,True,False,,,,2000-01-01T00:00:00+00:00
+Torp skole,975271056,0.0,0.0,7.0,True,False,2010-11-01T23:50:57.647+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torsken skole,975285480,0.0,0.0,19.0,True,False,2011-09-27T09:23:17.437+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torstrand skole,974584670,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.107+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Torvik skole,875283642,0.0,0.0,15.0,True,False,2010-11-01T23:42:03.937+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tovdal oppvekstsenter,975283313,0.0,0.0,9.0,True,False,2010-11-01T23:54:59.59+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Trengereid Oppveksttun,974738155,60.42738,5.62848,46.0,True,False,2024-10-06T01:15:19.793+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tresfjord oppvekstsenter skule,975284212,62.52133,7.12664,15.0,True,False,2026-08-01T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Trolandshamar skule,875287842,0.0,0.0,12.0,True,False,2016-10-12T10:09:01.543+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Trollvik skole,874569232,0.0,0.0,19.0,True,False,2017-09-21T10:09:55.417+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tromstun Ifk,995066432,69.65042,19.01452,54.0,True,False,2021-01-12T01:16:08.653+00:00,False,False,True,True,False,,,,2010-01-01T00:00:00+00:00
+Tromvik skole,974566559,0.0,0.0,19.0,True,False,2011-06-03T17:13:29.567+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tromøy ungdomsskole,975299759,0.0,0.0,9.0,True,False,2010-11-01T23:58:09.643+00:00,False,False,True,True,False,,,,1984-08-01T00:00:00+00:00
+Trå skule,875281542,0.0,0.0,12.0,True,False,2016-08-25T10:07:22.05+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tuastad skole,975275035,59.35083,5.36365,11.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tuddal skule,975278603,0.0,0.0,8.0,True,False,2019-09-16T07:06:55.81+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tufsingdal skole,975273555,62.28104,11.74155,4.0,True,False,2011-06-03T17:18:13.447+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tunes skole,974738104,60.43198,5.49641,12.0,True,False,2011-06-03T17:16:37.927+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tunhaug skole,975318095,0.0,0.0,1.0,True,False,2010-11-10T16:56:06.8+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Tunhovd oppvekstsenter Avdeling skole,875284002,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tunnsjø oppvekstsenter avd skole,974626624,0.0,0.0,17.0,True,False,2012-11-02T13:38:46.247+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tuv oppvekstsenter Avd. skole,975279367,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tuv skole,975284794,60.87804,8.48372,30.0,True,False,2023-08-02T01:15:20.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tvedestrand skole,975283151,58.62492,8.92861,42.0,True,False,2025-04-04T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tysse Barnetun avd skule,975286274,0.0,0.0,12.0,True,False,2010-11-01T23:55:57.183+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tysvær Læringsarena,918191399,59.41339,5.40471,11.0,True,False,2021-07-07T01:16:21.99+00:00,False,False,True,True,False,,,,2016-12-01T00:00:00+00:00
+Tåtøy skole,975278344,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tørvikbygd skule,973953966,60.29939,6.16738,46.0,True,False,2025-09-17T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Udnes skole,975289621,0.0,0.0,2.0,True,False,2012-11-02T13:44:23.937+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Ulefoss skole,974608618,59.27975,9.26229,8.0,True,False,2016-08-31T10:01:06.26+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ullavik skule,974618575,62.40305,6.58331,15.0,True,False,2023-10-18T01:15:26.853+00:00,False,False,True,True,False,,,,1973-12-26T00:00:00+00:00
+Ullern skole,975273016,60.22651,11.63532,4.0,True,False,2019-09-25T07:09:33.437+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ullevål Sykehus Avdeling skole,973626418,0.0,0.0,3.0,True,False,2010-11-01T23:43:40.76+00:00,False,False,True,True,True,,,,1979-01-01T00:00:00+00:00
+Ulnes skule,975273733,0.0,0.0,5.0,True,False,2011-06-03T17:18:15.883+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ulstein skule,975277399,62.35675,5.82667,15.0,True,False,2026-10-29T01:00:00+00:00,False,False,True,True,False,,84.0,,1969-02-01T00:00:00+00:00
+Ulsåk skole,975284786,60.84879,8.61967,30.0,True,False,2023-08-02T01:15:20.04+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ulvestad skule,975277607,62.15624,5.91738,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ulvsvåg skole,974050102,0.0,0.0,18.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Undredal skule,975276201,0.0,0.0,14.0,True,False,2010-11-01T23:52:41.197+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Unn-Skolen,985717559,0.0,0.0,19.0,True,False,2010-11-02T00:04:15.757+00:00,False,False,True,True,False,,,,2003-01-01T00:00:00+00:00
+Uthaug skole,975282414,0.0,0.0,16.0,True,False,2011-06-03T17:20:06.78+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Utvik skule,975277003,0.0,0.0,14.0,True,False,2010-11-01T23:52:55.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Utøy skole,975269302,63.86098,11.15635,50.0,True,False,2022-08-02T01:15:14.82+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vaktmestere Skole/sfo,987925833,58.88802,5.64781,11.0,True,False,2010-11-02T00:06:08.927+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Valberg skole,975288722,0.0,0.0,18.0,True,False,2012-11-02T13:44:14.973+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Valebø skole,975278166,59.3123,9.33405,8.0,True,False,2016-03-03T09:53:40.29+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Valsvik skule,975272133,0.0,0.0,14.0,True,False,2020-10-12T07:21:04.733+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Valsøyfjord barne- og ungdomsskole,975282198,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vandve skole,975286851,66.12404,12.267,18.0,True,False,2010-11-01T23:56:06.573+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vangsnes skule,975299988,0.0,0.0,14.0,True,False,2020-10-12T07:21:05.923+00:00,False,False,True,True,False,,,,1986-01-01T00:00:00+00:00
+Vanvik oppvekstsenter,974617072,59.54799,6.3621,11.0,True,False,2024-08-02T01:15:15.573+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vassbygdi skule,875292862,0.0,0.0,14.0,True,False,2010-11-01T23:42:11.36+00:00,False,False,True,True,False,,,,1972-01-04T00:00:00+00:00
+Vasshaug skole,981140273,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1997-08-01T00:00:00+00:00
+Vasshus skule,975275752,58.80879,5.61917,11.0,True,False,2019-10-02T07:06:55+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vatne barneskule,975284085,62.55721,6.6244,15.0,True,False,2025-09-24T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vatne skole,974610957,58.86398,5.79136,11.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1981-11-17T00:00:00+00:00
+Vatne ungdomsskule,975290190,62.54704,6.59899,15.0,True,False,2025-09-24T02:00:00+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Vatnestrøm oppvekstsenter,975280926,58.42004,8.0675,42.0,True,False,2023-09-05T01:15:28.657+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vats skule,975284867,0.0,0.0,6.0,True,False,2010-11-01T23:55:31.083+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vegård skole,975284557,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Veidholmen barneskole,975282252,63.51961,7.95501,15.0,True,False,2011-06-03T17:20:04.71+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Veidnes skole,881667142,0.0,0.0,20.0,True,False,2010-11-01T23:42:26.7+00:00,False,False,True,True,False,,,,1999-08-01T00:00:00+00:00
+Veidnes skole,917152659,0.0,0.0,20.0,True,False,2019-10-02T07:05:57.823+00:00,False,False,True,True,False,,,,2016-06-01T00:00:00+00:00
+Veierland skole,975271293,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vekkom skole,975274284,61.52615,10.13586,5.0,True,False,2011-06-03T17:18:23.5+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Velledalen skule,974618583,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ven skole,975282279,63.35138,9.27622,50.0,True,False,2026-09-09T02:00:00+00:00,False,False,True,True,False,,15.0,,1969-02-01T00:00:00+00:00
+Vengsøy skole,974566575,0.0,0.0,54.0,True,False,2023-09-15T01:15:25.24+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vereide skule,975288897,0.0,0.0,14.0,True,False,2010-11-01T23:56:49.003+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Veslestua skole,979797680,59.95058,11.01271,2.0,True,False,2010-11-02T00:01:24.823+00:00,False,False,True,True,False,,,,1998-04-01T00:00:00+00:00
+Vestby videregående skole avd grunnskole,914014174,59.60693,10.75801,32.0,True,False,2026-08-27T02:00:00+00:00,False,False,True,True,False,,0.0,,2014-08-01T00:00:00+00:00
+Vestly skule,975275701,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestmarka oppvekstsenter Avdeling skole,975273083,0.0,0.0,4.0,True,False,2010-11-01T23:51:37.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestmyra Skolesenter Avdeling Fauske Sentralskole,974628503,0.0,0.0,18.0,True,False,2011-06-03T17:16:22.547+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestre Hyen skule,875289322,0.0,0.0,14.0,True,False,2010-11-01T23:42:08.993+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Vestre Trysil skole,975273369,61.10525,11.98929,34.0,True,False,2025-10-27T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestrefjord skule,975284093,0.0,0.0,15.0,True,False,2010-11-01T23:55:14.243+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestringsbygda skole,975273741,0.0,0.0,5.0,True,False,2011-06-03T17:18:16.07+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestsida skole,975273784,0.0,0.0,5.0,True,False,2018-08-07T10:11:20.913+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestsiden skole,975277836,0.0,0.0,8.0,True,False,2010-11-01T23:53:10.39+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vestskogen skole,975271331,59.2438,10.39255,38.0,True,False,2021-09-07T01:17:07.703+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vevang skole,975283526,0.0,0.0,15.0,True,False,2018-10-05T10:50:28.24+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vevring skule,975276619,61.49048,5.39368,46.0,True,False,2024-10-17T01:15:21.3+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vidarheim skole,975274276,0.0,0.0,5.0,True,False,2014-11-20T09:49:06.087+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Viggja oppvekstsenter Avdeling skole,974563258,63.34311,9.98998,50.0,True,False,2026-05-02T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vigmostad skole,975271692,0.0,0.0,10.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vigre skule,875275852,58.65936,5.59859,11.0,True,False,2016-09-30T09:58:12.397+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vik skole,974573415,0.0,0.0,15.0,True,False,2020-01-01T07:13:13.493+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vik skole,974548836,58.36966,8.62353,9.0,True,False,2010-11-01T23:45:15.623+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vik skole,975269094,0.0,0.0,17.0,True,False,2010-11-01T23:50:43.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vik skule,974618591,62.37684,6.57947,15.0,True,False,2023-10-18T01:15:18.543+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vik-Bessaker skole,975282570,0.0,0.0,16.0,True,False,2020-01-01T07:10:58.28+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vikamyra skole,973994611,0.0,0.0,15.0,True,False,2010-11-01T23:44:19.21+00:00,False,False,True,True,False,,,,1980-11-07T00:00:00+00:00
+Vikarar i skule,988161160,0.0,0.0,15.0,True,False,2014-10-23T09:51:57.35+00:00,False,False,True,True,False,,,,2004-01-01T00:00:00+00:00
+Vike oppvekstsenter skule,975284255,0.0,0.0,15.0,True,False,2010-11-01T23:55:17.663+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vikebygda skule,875277502,0.0,0.0,15.0,True,False,2019-09-19T07:06:55.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vikvarvet skole,975282937,0.0,0.0,16.0,True,False,2010-11-01T23:54:52.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vikøy-Aksnes skule,973953974,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.1+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Villaveien barneskole,975286371,68.44118,17.41519,18.0,True,False,2013-10-21T09:25:13.113+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vines skule,975281760,60.41018,6.51479,12.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vinje oppvekstsenter,975278786,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vinje skole,975269256,64.26378,12.28486,17.0,True,False,2013-03-08T14:49:07.347+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vinjeøra skole,975279146,63.20489,8.98487,50.0,True,False,2025-10-01T02:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vinne skole,975279243,0.0,0.0,17.0,True,False,2019-09-02T07:05:51.007+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vinnes skule,975287874,0.0,0.0,12.0,True,False,2010-11-01T23:56:31.89+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Visthus skole,974569574,65.7259,12.59822,18.0,True,False,2024-02-27T01:15:22+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Volbu skule,975273636,0.0,0.0,5.0,True,False,2011-06-03T17:18:14.407+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Volden skole,975279294,0.0,0.0,17.0,True,False,2018-10-15T10:06:11.003+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Voll skole,975282724,0.0,0.0,16.0,True,False,2017-09-11T10:24:28.19+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vollan skole,975282643,0.0,0.0,16.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vormsund skole,975272419,60.15915,11.43019,2.0,True,False,2010-11-01T23:51:23.867+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vågan oppvekstsenter Avdeling skole,975282287,63.45168,9.28353,16.0,True,False,2010-11-01T23:54:40.41+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vågstranda skule,974747871,0.0,0.0,15.0,True,False,2020-09-21T07:20:27.947+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vålbyen skole,975273229,60.6721,11.83017,34.0,True,False,2021-09-02T01:16:17.037+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Vålen skole,975268845,0.0,0.0,17.0,True,False,2013-03-08T14:49:07.803+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Værlandet skule,975276414,0.0,0.0,14.0,True,False,2010-11-01T23:52:45+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Værum oppvekstsenter Skolen,975268985,0.0,0.0,17.0,True,False,2010-11-01T23:50:41.87+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Yli skule,975278212,0.0,0.0,8.0,True,False,2016-03-14T13:25:37+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ytre Solund skule,875272012,61.00779,4.66819,14.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ytre Stadlandet Grendaskule,875276832,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Å skole,975282740,62.98557,9.74356,16.0,True,False,2013-01-22T09:26:33.747+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Å ungdomsskole,875299972,58.15782,7.09829,10.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1986-08-01T00:00:00+00:00
+Åg skole,975287394,0.0,0.0,18.0,True,False,2010-11-01T23:56:18.19+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åkre skule,975278425,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ålvundeid skule,975283712,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åmot ungdomsskole,975273407,61.14017,11.36681,34.0,True,False,2023-08-09T01:15:18+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åmotsdal skule,975278611,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åmotsmarka skole,976827554,58.32961,6.98284,10.0,True,False,2011-06-03T17:23:27.233+00:00,False,False,True,True,False,,,,1995-08-01T00:00:00+00:00
+Åmås skule,975277690,0.0,0.0,15.0,True,False,2010-11-01T23:53:08.227+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åmøy skole,974611554,59.03963,5.75885,11.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åna-Sira Interkommunale skole,975275973,0.0,0.0,10.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ånstad oppvekstsenter Avdeling skole,975285707,0.0,0.0,19.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åpta barneskole,975271412,0.0,0.0,10.0,True,False,2010-11-01T23:51:05.57+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åram barne- og ungdomsskule,975277364,0.0,0.0,15.0,True,False,2012-11-02T13:41:45.193+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Årebrot skule,875271962,0.0,0.0,14.0,True,False,2012-11-02T13:31:55.77+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Årengen skole,975270793,60.78177,10.93886,4.0,True,False,2011-06-03T17:17:27.54+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Årtun skule,875275372,0.0,0.0,11.0,True,False,2011-06-03T17:09:03.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Årviksand skole,975268616,70.20208,20.52619,19.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Årø skole,975278379,0.0,0.0,8.0,True,False,2010-11-01T23:53:21.823+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åsane skole,974598876,58.1197,7.94784,42.0,True,False,2026-12-01T01:00:00+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åsbygda skole,975284506,60.20555,10.36781,6.0,True,False,2011-06-03T17:20:42.97+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åse skole,975288315,0.0,0.0,18.0,True,False,2010-11-01T23:56:39.793+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Åsen skole,975270742,61.02678,10.75389,34.0,True,False,2026-08-19T02:00:00+00:00,False,False,True,True,False,,37.0,,1969-02-01T00:00:00+00:00
+Åsvang skule,974597128,0.0,0.0,5.0,True,False,2012-11-02T13:37:42.277+00:00,False,False,True,True,False,,,,1979-10-09T00:00:00+00:00
+Åttekanten skole,975280470,59.10371,10.87391,30.0,True,False,2021-08-26T01:16:14.35+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øberg skole,974591456,59.1108,11.42359,1.0,True,False,2019-08-27T07:05:48.937+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ødegård skole,873994622,0.0,0.0,15.0,True,False,2010-11-01T23:41:17.263+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øen skule,975272036,0.0,0.0,14.0,True,False,2010-11-01T23:51:16.777+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øksendal skole,975296741,0.0,0.0,10.0,True,False,2010-11-01T23:57:49.757+00:00,False,False,True,True,False,,,,1978-10-25T00:00:00+00:00
+Øksningan skole,975286517,0.0,0.0,18.0,True,False,2011-06-03T17:21:05.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ølve skule,975281612,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Østby skole,973679511,0.0,0.0,4.0,True,False,2011-06-03T17:11:12.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Østbygda skole,975290417,0.0,0.0,1.0,True,False,2010-11-01T23:57:20.21+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Østbytunet Skole/sia skole,974587793,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Østfold Fylkeskommunale grunnskole,988612782,0.0,0.0,1.0,True,False,2010-11-02T00:06:56.193+00:00,False,False,True,True,False,,,,2005-08-01T00:00:00+00:00
+Østsiden skole,975273202,0.0,0.0,4.0,True,False,2011-06-03T17:18:08.733+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øverbotn skole,975285537,0.0,0.0,19.0,True,False,2010-11-01T23:55:43.393+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øverbygda skole,975282945,63.2008,11.13554,50.0,True,False,2021-10-10T01:16:23.49+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øverbygda skole,974621789,0.0,0.0,18.0,True,False,2011-06-03T17:16:06.963+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øverås oppvekstsenter,975284204,62.62785,7.09094,15.0,True,False,2011-06-03T17:20:39.25+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øvre Bardu skole,975285618,68.827,18.42333,55.0,True,False,2024-10-16T01:15:17.723+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øvre Rindal skole,975283909,0.0,0.0,15.0,True,False,2016-10-24T10:20:13.71+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øvre Slettheia oppvekstsenter skole,974598612,0.0,0.0,42.0,True,False,2024-10-27T01:15:14.67+00:00,False,False,True,True,False,,,,1978-10-19T00:00:00+00:00
+Øvre Vats skule,874618152,0.0,0.0,11.0,True,False,2010-11-01T23:41:36.983+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øye skole,875271792,58.27681,6.86829,10.0,True,False,2011-06-03T17:08:59.043+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øye skule,874597082,0.0,0.0,5.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øye skule,975283828,62.98162,8.71466,15.0,True,False,2021-01-07T01:16:09.313+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øysletta skole,975269132,64.46452904987443,12.05440535374795,17.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
