@@ -16,6 +16,7 @@ def add_csv_to_feature_group(
         <b>Elevtall:</b> {round(row["Elevtall"]) if pd.notna(row["Elevtall"]) else "Ikke registrert"}<br>
         <b>Antall ansatte:</b> {round(row["AntallAnsatte"]) if pd.notna(row["AntallAnsatte"]) else "Ikke registrert"}<br>
         <b>Oppstart:</b> {pd.to_datetime(row["OppstartsEllerStiftelsesdato"]).strftime("%d.%m.%Y") if pd.notnull(row["OppstartsEllerStiftelsesdato"]) else "Ukjent"}<br>
+        {f'<b>Nedlagt:</b> {pd.to_datetime(row["UtgaattDato"]).strftime("%d.%m.%Y") if pd.notnull(row["UtgaattDato"]) else "Ukjent"}<br>' if not row["ErAktiv"] else ""}
     </div>
 """
         fm.Marker(
