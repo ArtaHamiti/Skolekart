@@ -22,9 +22,9 @@ def fill_coordinates_for_schools_missing_it(from_school_list_csv: str, to_school
 def print_info_about_schools_missing_coordinates(csv_file: str) -> None:
     df = pd.read_csv(csv_file)
     print("Antall skoler uten koordinater: ", len(df))
-    print("     hvorav antall nedlagte: ", len(df[df["ErAktiv"] == False]))
+    print("     hvorav antall aktive: ", len(df[df["ErAktiv"] == True]))
     aktive_df = df[df["ErAktiv"] == True]
-    print("Et utvalg av de aktive: ", aktive_df[:10])
+    print("Et utvalg av de aktive: ", aktive_df[:20])
 
 dato = "06122026_1102"
 
@@ -33,6 +33,5 @@ dato = "06122026_1102"
 
 #make_missing_schools_csv(f"alle_skoler_{dato}.csv")
 
-filename = "skoler_som_mangler_koordinater_06122026_1441.csv"
-
+filename = "skoler_som_mangler_koordinater_06122026_1843.csv"
 print_info_about_schools_missing_coordinates(filename)
