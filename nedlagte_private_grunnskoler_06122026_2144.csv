@@ -1,0 +1,9 @@
+Navn,Organisasjonsnummer,Breddegrad,Lengdegrad,Fylkesnummer,ErSkole,ErAktiv,UtgaattDato,ErPrivatskole,ErVideregaaendeSkole,ErGrunnskole,ErOffentligSkole,ErSpesialskole,Godkjenningslov,Elevtall,AntallAnsatte,OppstartsEllerStiftelsesdato
+Haugesund Toppidrettsgymnas ungdomsskole AS,820369572,59.42576,5.27431,11.0,True,False,2020-03-12T07:14:44.12+00:00,True,False,True,False,False,friskoleloven,,,2018-08-01T00:00:00+00:00
+Hoppensprett ungdomsskole Brårud AS As,918585885,60.21096,11.33747,2.0,True,False,2019-11-25T07:30:16.383+00:00,True,False,True,False,False,friskoleloven,,,2017-01-31T00:00:00+00:00
+Idrettsungdomsskolen - Lerkendal AS,913491122,63.36776,10.38058,16.0,True,False,2016-12-15T11:32:07.79+00:00,True,False,True,False,False,privatskoleloven,,,2014-03-27T00:00:00+00:00
+Krohnstad Montessoriskole AS,920335438,62.7499,7.26462,15.0,True,False,2020-12-20T01:17:19.41+00:00,True,False,True,False,False,friskoleloven,,,2018-01-04T00:00:00+00:00
+Momo Waldorfskole AS,996747972,0.0,0.0,16.0,True,False,2016-03-14T13:25:37.087+00:00,True,False,True,False,False,privatskoleloven,,,2011-03-16T00:00:00+00:00
+Oasen skole Øst AS,997922905,0.0,0.0,10.0,True,False,2014-12-18T10:56:17.68+00:00,True,False,True,False,False,privatskoleloven,,,2012-01-23T00:00:00+00:00
+Skien steinerskole AS,930733881,59.23088,9.59315,40.0,True,False,2026-05-22T02:00:00+00:00,True,False,True,False,False,privatskoleloven,,,2023-01-04T00:00:00+00:00
+Trondheim Montessoriskole AS,996768848,0.0,0.0,12.0,True,False,2013-12-16T09:37:38.723+00:00,True,False,True,False,False,privatskoleloven,,,2011-03-28T00:00:00+00:00

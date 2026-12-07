@@ -1,9 +1,5 @@
 import pandas as pd
+from datetime import datetime
 
-df1 = pd.read_csv("privatskoler_vgs.csv")
-df2 = pd.read_csv("privatskoler_vgs_godkjente_etter_privatskoleloven_per_2025.csv")
-
-diff = df1[~df1['Organisasjonsnummer'].isin(df2['Organisasjonsnummer'])]
-
-
-print(diff)
+dato = datetime.now().strftime("%d%m%Y_%H%M")
+print(dato)
