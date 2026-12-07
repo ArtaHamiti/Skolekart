@@ -72,7 +72,7 @@ Byrte skule,974633299,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.093+00:00,False
 Bysheim skule,975286282,0.0,0.0,12.0,True,False,2010-11-01T23:55:57.383+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Byskogen skole,974584557,0.0,0.0,7.0,True,False,2016-03-14T13:25:37.11+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Bådalen skole,975289788,0.0,0.0,15.0,True,False,2011-06-03T17:21:43.333+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
-Bærums Verk skole,974552051,0.0,0.0,2.0,True,False,2020-08-12T07:19:16.007+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
+Bærums Verk skole,974552051,59.942956630700884,10.509530774957659,2.0,True,False,2020-08-12T07:19:16.007+00:00,False,False,True,True,False,,,,1985-08-01T00:00:00+00:00
 Bø skule,974616939,0.0,0.0,15.0,True,False,2010-11-01T23:48:44.69+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Bøen skole,974548372,0.0,0.0,8.0,True,False,2012-11-02T13:35:18.613+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Bøkestua skole,973576127,0.0,0.0,7.0,True,False,2011-06-03T17:10:59.277+00:00,False,False,True,True,False,,,,1993-08-01T00:00:00+00:00
@@ -785,10 +785,10 @@ Trolandshamar skule,875287842,0.0,0.0,12.0,True,False,2016-10-12T10:09:01.543+00
 Trollvik skole,874569232,0.0,0.0,19.0,True,False,2017-09-21T10:09:55.417+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Tromvik skole,974566559,0.0,0.0,19.0,True,False,2011-06-03T17:13:29.567+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Tromøy ungdomsskole,975299759,0.0,0.0,9.0,True,False,2010-11-01T23:58:09.643+00:00,False,False,True,True,False,,,,1984-08-01T00:00:00+00:00
-Trondheim Montessoriskole AS,996768848,0.0,0.0,12.0,True,False,2013-12-16T09:37:38.723+00:00,True,False,True,False,False,privatskoleloven,,,2011-03-28T00:00:00+00:00
-Trå skule,875281542,0.0,0.0,12.0,True,False,2016-08-25T10:07:22.05+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Tuddal skule,975278603,0.0,0.0,8.0,True,False,2019-09-16T07:06:55.81+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Tunhaug skole,975318095,0.0,0.0,1.0,True,False,2010-11-10T16:56:06.8+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Trondheim Montessoriskole AS (Akademiet Bergen?),996768848,60.38821647944758,5.331403706000006,12.0,True,False,2013-12-16T09:37:38.723+00:00,True,False,True,False,False,privatskoleloven,,,2011-03-28T00:00:00+00:00
+Trå skule,875281542,60.09718840587746,5.97487265631817,12.0,True,False,2016-08-25T10:07:22.05+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tuddal skule,975278603,59.75599457356452,8.787068684463165,8.0,True,False,2019-09-16T07:06:55.81+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Tunhaug skole,975318095,59.277853147814334,11.088321097640133,1.0,True,False,2010-11-10T16:56:06.8+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
 Tunhovd oppvekstsenter Avdeling skole,875284002,0.0,0.0,6.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Tunnsjø oppvekstsenter avd skole,974626624,0.0,0.0,17.0,True,False,2012-11-02T13:38:46.247+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Tuv oppvekstsenter Avd. skole,975279367,0.0,0.0,17.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
@@ -823,7 +823,7 @@ Velledalen skule,974618583,0.0,0.0,15.0,True,False,2016-03-14T13:25:37.09+00:00,
 Vengsøy skole,974566575,0.0,0.0,54.0,True,False,2023-09-15T01:15:25.24+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Vereide skule,975288897,0.0,0.0,14.0,True,False,2010-11-01T23:56:49.003+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
 Vestby skole avd Garder,975272141,59.581128344481016,10.807586411151512,32.0,True,True,,False,False,True,True,False,,,0.0,1969-02-01T00:00:00+00:00
-Vestli skole,974590344,0.0,0.0,3.0,True,True,,False,False,True,True,False,,628.0,143.0,1971-12-30T00:00:00+00:00
+Vestli skole,974590344,59.971391418093134,10.928135999520876,3.0,True,True,,False,False,True,True,False,,628.0,143.0,1971-12-30T00:00:00+00:00
 Vestlund skole,974556731,0.0,0.0,12.0,True,False,2010-11-01T23:45:27.8+00:00,False,True,False,True,False,,,,1995-01-01T00:00:00+00:00
 Vestly skule,975275701,0.0,0.0,11.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Vestmarka oppvekstsenter Avdeling skole,975273083,0.0,0.0,4.0,True,False,2010-11-01T23:51:37.597+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
@@ -870,7 +870,7 @@ Yli skule,975278212,0.0,0.0,8.0,True,False,2016-03-14T13:25:37+00:00,False,False
 Ytre Namdal videregående skole avd Nærøy,977188679,0.0,0.0,17.0,True,False,2010-11-02T00:00:25.48+00:00,False,True,False,True,False,,,,1977-10-13T00:00:00+00:00
 Ytre Stadlandet Grendaskule,875276832,0.0,0.0,14.0,True,False,2016-03-14T13:25:37.097+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Åarjelsaemien Vierhtiesåafoe - Sørsamisk Kunnskapspark,974756277,65.5987216813726,13.991460869151046,18.0,True,True,,False,False,True,True,False,,,37.0,1965-12-31T00:00:00+00:00
-Åfarnes barne- og ungdomsskole,974747960,0.0,0.0,15.0,True,True,,False,False,True,True,False,,96.0,32.0,1965-12-31T00:00:00+00:00
+Åfarnes barne- og ungdomsskole,974747960,62.65836493556498,7.503720480638367,15.0,True,True,,False,False,True,True,False,,96.0,32.0,1965-12-31T00:00:00+00:00
 Åg skole,975287394,0.0,0.0,18.0,True,False,2010-11-01T23:56:18.19+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Åkre skule,975278425,0.0,0.0,8.0,True,False,2016-03-14T13:25:37.09+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Ål vidaregåande skole avd Hovet Fiskeanlegg,978569587,0.0,0.0,6.0,True,False,2010-11-02T00:00:37.407+00:00,False,True,False,True,False,,,,1997-06-10T00:00:00+00:00
@@ -884,21 +884,21 @@ Ytre Stadlandet Grendaskule,875276832,0.0,0.0,14.0,True,False,2016-03-14T13:25:3
 Åram barne- og ungdomsskule,975277364,0.0,0.0,15.0,True,False,2012-11-02T13:41:45.193+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Årebrot skule,875271962,0.0,0.0,14.0,True,False,2012-11-02T13:31:55.77+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Årtun skule,875275372,0.0,0.0,11.0,True,False,2011-06-03T17:09:03.987+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Årviksand skole,827576212,0.0,0.0,55.0,True,True,,False,False,True,True,False,,6.0,5.0,2021-08-01T00:00:00+00:00
+Årviksand skole,827576212,70.19771805853674,20.527199825241652,55.0,True,True,,False,False,True,True,False,,6.0,5.0,2021-08-01T00:00:00+00:00
 Årø skole,975278379,0.0,0.0,8.0,True,False,2010-11-01T23:53:21.823+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Åse skole,975288315,0.0,0.0,18.0,True,False,2010-11-01T23:56:39.793+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Åsvang skule,974597128,0.0,0.0,5.0,True,False,2012-11-02T13:37:42.277+00:00,False,False,True,True,False,,,,1979-10-09T00:00:00+00:00
-Ødegård skole,873994622,0.0,0.0,15.0,True,False,2010-11-01T23:41:17.263+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Øen skule,975272036,0.0,0.0,14.0,True,False,2010-11-01T23:51:16.777+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Øksendal skole,975296741,0.0,0.0,10.0,True,False,2010-11-01T23:57:49.757+00:00,False,False,True,True,False,,,,1978-10-25T00:00:00+00:00
+Ødegård skole,873994622,62.794447838209344,7.655865792940768,15.0,True,False,2010-11-01T23:41:17.263+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øen skule,975272036,61.223479425575064,5.202022609395258,14.0,True,False,2010-11-01T23:51:16.777+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øksendal skole,975296741,58.671774349160664,6.720860261103387,10.0,True,False,2010-11-01T23:57:49.757+00:00,False,False,True,True,False,,,,1978-10-25T00:00:00+00:00
 Øksnevad videregående skole,974624451,58.80104938915596,5.6714290831021525,11.0,True,True,,False,True,False,True,False,,,149.0,1969-02-01T00:00:00+00:00
-Øksningan skole,975286517,0.0,0.0,18.0,True,False,2011-06-03T17:21:05.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Ølve skule,975281612,0.0,0.0,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Øksningan skole,975286517,66.00211415724488,12.234830726843567,18.0,True,False,2011-06-03T17:21:05.923+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Ølve skule,975281612,60.012327639156304,5.813813840302559,12.0,True,False,2016-03-14T13:25:37.093+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
 Øraker skole,974590638,59.92560761061807,10.639076232041814,3.0,True,True,,False,False,True,True,False,,380.0,65.0,1969-02-01T00:00:00+00:00
-Ørskog vidaregåande skule,974576627,0.0,0.0,15.0,True,False,2013-02-01T09:20:52.873+00:00,False,True,False,True,False,,,,1969-02-01T00:00:00+00:00
-Østby skole,973679511,0.0,0.0,4.0,True,False,2011-06-03T17:11:12.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
-Østbygda skole,975290417,0.0,0.0,1.0,True,False,2010-11-01T23:57:20.21+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
-Østbytunet Skole/sia skole,974587793,0.0,0.0,2.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
+Ørskog vidaregåande skule,974576627,62.48473999054021,6.847540209464076,15.0,True,False,2013-02-01T09:20:52.873+00:00,False,True,False,True,False,,,,1969-02-01T00:00:00+00:00
+Østby skole,973679511,61.255300917332086,12.52859152652177,4.0,True,False,2011-06-03T17:11:12.717+00:00,False,False,True,True,False,,,,1969-02-01T00:00:00+00:00
+Østbygda skole,975290417,59.38167658428757,11.468007268810835,1.0,True,False,2010-11-01T23:57:20.21+00:00,False,False,True,True,False,,,,1965-12-31T00:00:00+00:00
+Østbytunet Skole/sia skole,974587793,59.9246794974808,10.997174253499876,2.0,True,False,2016-03-14T13:25:37.103+00:00,False,False,True,True,False,,,,1989-01-01T00:00:00+00:00
 Østfold Fylkeskommunale grunnskole,988612782,0.0,0.0,1.0,True,False,2010-11-02T00:06:56.193+00:00,False,False,True,True,False,,,,2005-08-01T00:00:00+00:00
 Østfold Ressurs De videregående Skolene i Fredrikstad,973582690,0.0,0.0,1.0,True,False,2010-11-01T23:43:32.577+00:00,False,True,False,True,False,,,,1995-01-01T00:00:00+00:00
 Østli skole,975322645,59.7821402691848,10.806754989703865,32.0,True,True,,False,False,True,True,False,,422.0,62.0,1992-08-17T00:00:00+00:00

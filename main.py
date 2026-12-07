@@ -8,6 +8,6 @@ def main():
     alle_skoler_filnavn = "alle_skoler_06122026_1102.csv"
     #fill_coordinates_for_schools_missing_it("skoler_som_mangler_koordinater_under_oppdatering.csv", alle_skoler_filnavn)
     #update_filtered_schools_csvs(alle_skoler_csv_filnavn=alle_skoler_filnavn)
-    dato = "07122026_1225"
+    dato = "07122026_1249"
     make_map(dato)
 main()
