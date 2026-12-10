@@ -1,15 +1,10 @@
-import numpy as pd
 import pandas as pd
 import requests
-from datetime import datetime
 
-dato = datetime.now().strftime("d%m%Y")
-
-
-def get_all_sub_unities_of_private_schools():
+def get_all_sub_unities_of_private_schools(private_schools_filename, make_csv: bool = True) -> pd.DataFrame:
     sub_unity_list = []
     count = 0
-    file = pd.read_csv(f"privatskoler_godkjente_etter_privatskoleloven_per_{dato}.csv")
+    file = pd.read_csv(private_schools_filename)
     for overordnet_orgnr in file["Orgnummer"]:
         count += 1
         print(
@@ -25,9 +20,10 @@ def get_all_sub_unities_of_private_schools():
         data = r.json()
         for unity in data.get("_embedded", {}).get("underenheter", []):
             sub_unity_list.append(unity["organisasjonsnummer"])
-    return pd.DataFrame(sub_unity_list, columns=["Orgnummer"])
+    res = pd.DataFrame(sub_unity_list, columns=["Orgnummer"])
+    if make_csv:
+        res.to_csv("underenheter_" + private_schools_filename, index=False)
+    return res
 
-
-get_all_sub_unities_of_private_schools().to_csv(
-    "underenheter_privatskoler_per_2025.csv", index=False
-)
+if __name__ == "__main__":
+    get_all_sub_unities_of_private_schools("private_skoler_godkjent_etter_loven_fra_Udir_110122026.csv")
