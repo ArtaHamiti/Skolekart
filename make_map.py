@@ -1,6 +1,7 @@
 import numpy as np
 import folium as fm
 import pandas as pd
+from datetime import datetime
 
 
 # Generell funksjon for å legge til data fra csv-fil til en FeatureGroup
@@ -27,7 +28,7 @@ def add_csv_to_feature_group(
             ),  # Velg herfra: https://fontawesome.com/icons?d=gallery
         ).add_to(feature_group)
         
-def make_map(dato_for_filtrerte_filer: str, filename:str = "index.html"):
+def make_map(dato_for_filtrerte_filer: str = datetime.now().strftime("%d%m%Y_%H%M"), filename:str = "index.html"):
     Norway_coords = [59.9127, 10.7461]
     # Lage et kart over Norge
     m = fm.Map(location=Norway_coords, zoom_start=7, tiles="OpenStreetMap")

@@ -21,21 +21,24 @@ def main():
         # Fyll alle_skoler_df-en med koordinater vi vet mangler
         return fill_coordinates_for_schools_missing_it("skoler_som_mangler_koordinater_under_oppdatering.csv", all_schools_df)
 
-    def kryssjekk_private_skoler_med_liste_fra_Udir():
+    def kryssjekk_private_skoler_med_liste_fra_Udir(all_schools_df):
         # Legg til ny kolonne "GodkjentEtterLovenIfølgeUdir"
         nyeste_liste_fra_Udir = "private_skoler_godkjent_etter_loven_fra_Udir_110122026.csv"
         #sub_unities_df = get_all_sub_unities_of_private_schools(nyeste_liste_fra_Udir)
         nyeste_underliste = pd.read_csv("underenheter_private_skoler_godkjent_etter_loven_fra_Udir_110122026.csv", comment="#", dtype={"Orgnummer": str})
-        add_column_with_state_funding_info(nyeste_liste_fra_Udir, nyeste_underliste, all_schools_df)
-        double_check_private_schools_without_funding_manually("alle_skoler_test_privatskole_filtrering.csv")
+        all_schools_df = add_column_with_state_funding_info(nyeste_liste_fra_Udir, nyeste_underliste, all_schools_df)
+        all_schools_df = double_check_private_schools_without_funding_manually("alle_skoler_test_privatskole_filtrering.csv")
+        return all_schools_df
 
-
+    def lag_filtrerte_csver_og_kart(all_schools_df: pd. DataFrame, filtrerte_csver_dato: str = datetime.now().strftime("%d%m%Y_%H%M"), kart_navn: str = "index.html"):
         # Lag alle ønskede grupperinger i csv-filer
-        #make_filtered_schools_csvs(all_schools_df)
+        make_filtered_schools_csvs(all_schools_df)
+        # Lag kart basert på de filtrerte csv-filene med gitt datostempling
+        make_map(filtrerte_csver_dato, kart_navn)
 
-    hent_data_og_fyll_manglende_koordinater()
-
-    # Lag kart basert på de filtrerte csv-filene med gitt datostempling
-    # make_map("10122026_1544", "test_10122026_1544.html")
+    df = hent_data_og_fyll_manglende_koordinater()
+    df = kryssjekk_private_skoler_med_liste_fra_Udir(df)
+    lag_filtrerte_csver_og_kart(df)
+    
 
 main()
