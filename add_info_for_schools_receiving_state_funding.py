@@ -1,4 +1,8 @@
 import pandas as pd
+from datetime import datetime
+
+# Dagens dato og klokkeslett
+dato = datetime.now().strftime("%d%m%Y_%H%M")
 
 # Legg til en kolonne i alle_skoler_df-en med informasjon om skolen mottar statsstøtte
 def add_column_with_state_funding_info(
@@ -15,7 +19,7 @@ def add_column_with_state_funding_info(
 
     all_schools_df["GodkjentEtterLovenIfølgeUdir"] = all_schools_df["Organisasjonsnummer"].isin(state_funded_org_numbers)
     if make_csv:
-        all_schools_df.to_csv("alle_skoler_test_privatskole_filtrering.csv", index=False)
+        all_schools_df.to_csv(f"alle_skoler_med_privatskolelovkolonne{dato}.csv", index=False)
     return all_schools_df
 
 # Funksjon som lar oss dobbeltsjekke manuelt de skolene som ikke får statsstøtte. Hvis jeg ikke kommer til å få oppdatert privatskoleliste så ofte burde jeg legge til mulighet for funksjon her som oppdaterer "fasitlisten" med svarene vi gir som input her

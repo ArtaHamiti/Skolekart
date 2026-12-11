@@ -13,7 +13,7 @@ def fill_coordinates_for_schools_missing_it(from_school_list_csv: str, to_school
             to_school_list_df.loc[mask, "Breddegrad"] = row["Breddegrad"]
             to_school_list_df.loc[mask, "Lengdegrad"] = row["Lengdegrad"]
     if make_csv:
-        to_school_list_df.to_csv(f"alle_skoler_med_fylte_koordinater_{dato}", index=False)
+        to_school_list_df.to_csv(f"alle_skoler_med_fylte_koordinater_{dato}.csv", index=False)
     return to_school_list_df
 
 # Trengs denne lenger?

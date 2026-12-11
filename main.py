@@ -27,7 +27,6 @@ def main():
         #sub_unities_df = get_all_sub_unities_of_private_schools(nyeste_liste_fra_Udir)
         nyeste_underliste = pd.read_csv("underenheter_private_skoler_godkjent_etter_loven_fra_Udir_110122026.csv", comment="#", dtype={"Orgnummer": str})
         all_schools_df = add_column_with_state_funding_info(nyeste_liste_fra_Udir, nyeste_underliste, all_schools_df)
-        all_schools_df = double_check_private_schools_without_funding_manually("alle_skoler_test_privatskole_filtrering.csv")
         return all_schools_df
 
     def lag_filtrerte_csver_og_kart(all_schools_df: pd. DataFrame, filtrerte_csver_dato: str = datetime.now().strftime("%d%m%Y_%H%M"), kart_navn: str = "index.html"):
@@ -36,8 +35,11 @@ def main():
         # Lag kart basert på de filtrerte csv-filene med gitt datostempling
         make_map(filtrerte_csver_dato, kart_navn)
 
-    df = hent_data_og_fyll_manglende_koordinater()
-    df = kryssjekk_private_skoler_med_liste_fra_Udir(df)
+    #df = hent_data_og_fyll_manglende_koordinater()
+    #df = pd.read_csv("alle_skoler_med_fylte_koordinater_11122026_0829.csv", comment="#", dtype={"Organisasjonsnummer": str})
+    #df = kryssjekk_private_skoler_med_liste_fra_Udir(df)
+    #df = double_check_private_schools_without_funding_manually("alle_skoler_med_privatskolelovkolonne11122026_1000.csv")
+    df = pd.read_csv("alle_skoler_med_privatskolelovkolonne11122026_1000.csv", comment="#", dtype={"Organisasjonsnummer": str})
     lag_filtrerte_csver_og_kart(df)
     
 

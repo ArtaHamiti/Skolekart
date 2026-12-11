@@ -1,0 +1,5 @@
+Navn,Organisasjonsnummer,Breddegrad,Lengdegrad,Fylkesnummer,ErSkole,ErAktiv,UtgaattDato,ErPrivatskole,ErVideregaaendeSkole,ErGrunnskole,ErOffentligSkole,ErSpesialskole,Godkjenningslov,Elevtall,AntallAnsatte,OppstartsEllerStiftelsesdato,GodkjentEtterLovenIfølgeUdir
+International School Of Bergen,974187442,60.2948,5.28091,46.0,True,True,,True,False,True,False,False,opplæringsloven § 22-1,199.0,58.0,1989-01-02T00:00:00+00:00,False
+International School Of Stavanger avd Undervisning,974180693,58.95005,5.65417,11.0,True,True,,True,True,True,False,False,opplæringsloven § 22-1,337.0,126.0,1988-01-01T00:00:00+00:00,False
+Oslo International School,971845635,59.91956,10.58345,32.0,True,True,,True,True,True,False,False,opplæringsloven § 22-1,420.0,207.0,1971-12-29T00:00:00+00:00,False
+Stiftelsen Kristiansand International School,924563494,58.15611,8.01744,42.0,True,True,,True,False,True,False,False,opplæringsloven § 22-1,,,2026-10-06T00:00:00+00:00,False

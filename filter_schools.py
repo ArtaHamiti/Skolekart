@@ -11,8 +11,8 @@ def make_filtered_schools_csvs(all_schools_df: pd.DataFrame):
     active_schools_df = all_schools_df[all_schools_df["ErAktiv"] == True]
     # Videregående skoler
     aktive_vgs_df = active_schools_df[(active_schools_df["ErVideregaaendeSkole"] == True)]
-    aktive_private_vgs_godkjent_etter_lov_df = aktive_vgs_df[(aktive_vgs_df["ErPrivatskole"] == True) & aktive_vgs_df["Godkjenningslov"].notna()]
-    aktive_private_vgs_ikke_godkjent_etter_lov_df = aktive_vgs_df[(aktive_vgs_df["ErPrivatskole"] == True) & aktive_vgs_df["Godkjenningslov"].isna()]
+    aktive_private_vgs_godkjent_etter_lov_df = aktive_vgs_df[(aktive_vgs_df["ErPrivatskole"] == True) & (aktive_vgs_df["GodkjentEtterLovenIfølgeUdir"] == True)]
+    aktive_private_vgs_ikke_godkjent_etter_lov_df = aktive_vgs_df[(aktive_vgs_df["ErPrivatskole"] == True) & (aktive_vgs_df["GodkjentEtterLovenIfølgeUdir"] == False)]
 
     aktive_private_vgs_godkjent_etter_lov_df.to_csv(f"aktive_private_vgs_godkjent_etter_lov_{dato}.csv", index=False)
     aktive_private_vgs_ikke_godkjent_etter_lov_df.to_csv(f"aktive_private_vgs_ikke_godkjent_etter_lov_{dato}.csv", index=False)
@@ -24,8 +24,8 @@ def make_filtered_schools_csvs(all_schools_df: pd.DataFrame):
 
     # Grunnskoler
     aktive_grunnskoler_df = active_schools_df[(active_schools_df["ErGrunnskole"] == True)]
-    aktive_private_grunnskoler_godkjent_etter_lov_df = aktive_grunnskoler_df[(aktive_grunnskoler_df["ErPrivatskole"] == True) & aktive_grunnskoler_df["Godkjenningslov"].notna()]
-    aktive_private_grunnskoler_ikke_godkjent_etter_lov_df = aktive_grunnskoler_df[(aktive_grunnskoler_df["ErPrivatskole"] == True) & aktive_grunnskoler_df["Godkjenningslov"].isna()]
+    aktive_private_grunnskoler_godkjent_etter_lov_df = aktive_grunnskoler_df[(aktive_grunnskoler_df["ErPrivatskole"] == True) & (aktive_grunnskoler_df["GodkjentEtterLovenIfølgeUdir"] == True)]
+    aktive_private_grunnskoler_ikke_godkjent_etter_lov_df = aktive_grunnskoler_df[(aktive_grunnskoler_df["ErPrivatskole"] == True) & (aktive_grunnskoler_df["GodkjentEtterLovenIfølgeUdir"] == False)]
 
     aktive_private_grunnskoler_godkjent_etter_lov_df.to_csv(f"aktive_private_grunnskoler_godkjent_etter_lov_{dato}.csv", index=False)
     aktive_private_grunnskoler_ikke_godkjent_etter_lov_df.to_csv(f"aktive_private_grunnskoler_ikke_godkjent_etter_lov_{dato}.csv", index=False)
